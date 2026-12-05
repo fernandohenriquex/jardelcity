@@ -1,0 +1,14 @@
+Parlamentares...
+Traceback (most recent call last):
+  File "/home/runner/work/jardelcity/jardelcity/coletar.py", line 268, in <module>
+    explorar() if "--explorar" in sys.argv else coletar()
+                                                ^^^^^^^^^
+  File "/home/runner/work/jardelcity/jardelcity/coletar.py", line 157, in coletar
+    brutos = baixar("parlamentar")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/jardelcity/jardelcity/coletar.py", line 78, in baixar
+    d = get(url)
+        ^^^^^^^^
+  File "/home/runner/work/jardelcity/jardelcity/coletar.py", line 69, in get
+    raise RuntimeError(f"falhou: {url} ({ultimo})")
+RuntimeError: falhou: https://sapl.jardinopolis.sp.leg.br/api/parlamentares/parlamentar/?page_size=100 (<urlopen error timed out>)

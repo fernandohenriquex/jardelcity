@@ -1,0 +1,33 @@
+Endereço base: https://sapl.jardinopolis.sp.leg.br
+
+/api/schema/?format=json: <urlopen error timed out>
+/api/schema/: <urlopen error timed out>
+
+== parlamentar  /api/parlamentares/parlamentar/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/parlamentares/parlamentar/?page_size=2 (<urlopen error timed out>)
+
+== sessao  /api/sessao/sessaoplenaria/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/sessaoplenaria/?page_size=2 (<urlopen error timed out>)
+
+== materia  /api/materia/materialegislativa/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/materia/materialegislativa/?page_size=2 (<urlopen error timed out>)
+
+== autor  /api/base/autor/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/base/autor/?page_size=2 (<urlopen error timed out>)
+
+== presenca  /api/sessao/sessaoplenariapresenca/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/sessaoplenariapresenca/?page_size=2 (<urlopen error timed out>)
+
+== presenca_od  /api/sessao/presencaordemdia/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/presencaordemdia/?page_size=2 (<urlopen error timed out>)
+
+== votacao  /api/sessao/registrovotacao/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/registrovotacao/?page_size=2 (<urlopen error timed out>)
+
+== voto  /api/sessao/votoparlamentar/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/votoparlamentar/?page_size=2 (<urlopen error timed out>)
+
+== ordemdia  /api/sessao/ordemdia/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/ordemdia/?page_size=2 (<urlopen error timed out>)
+
+== expediente  /api/sessao/expedientemateria/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/expedientemateria/?page_size=2 (<urlopen error timed out>)
+
+== resultado  /api/sessao/tiporesultadovotacao/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/sessao/tiporesultadovotacao/?page_size=2 (<urlopen error timed out>)
+
+== filiacao  /api/parlamentares/filiacao/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/parlamentares/filiacao/?page_size=2 (<urlopen error timed out>)
+
+== partido  /api/parlamentares/partido/  ERRO: falhou: https://sapl.jardinopolis.sp.leg.br/api/parlamentares/partido/?page_size=2 (<urlopen error timed out>)
+
+
+Salvo em explorar.txt. Se algo deu ERRO ou faltou campo, mande este arquivo para ajustar.
