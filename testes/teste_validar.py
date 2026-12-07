@@ -31,7 +31,7 @@ def gravar(dados, pasta, omitir=()):
             (pasta / f"{nome}.json").write_text(json.dumps(conteudo), encoding="utf-8")
 
 
-def rodar(nome, esperado_passa, mudar=None, anterior=True, forcar=False, omitir=(), quebrar=None):
+def rodar(nome, esperado_passa, mudar=None, anterior=True, forcar=False, omitir=(), quebrar=None, esperado_aviso=False):
     tmp = pathlib.Path(tempfile.mkdtemp())
     try:
         velho, novo = base(), base()
@@ -42,13 +42,15 @@ def rodar(nome, esperado_passa, mudar=None, anterior=True, forcar=False, omitir=
         if quebrar:
             (tmp / "novo" / f"{quebrar}.json").write_text("{isto não é json", encoding="utf-8")
         try:
-            falhas, avisos, _ = validar.validar(tmp / "novo", tmp / "atual" if anterior else None, forcar)
+            falhas, avisos, _, comparacao = validar.validar(tmp / "novo", tmp / "atual" if anterior else None, forcar)
         except Exception as ex:  # noqa: BLE001
-            falhas, avisos = [f"quebrou: {ex}"], []
+            falhas, avisos, comparacao = [f"quebrou: {ex}"], [], []
         passou = not falhas
-        ok = passou == esperado_passa
-        print(f"{'ok ' if ok else 'ERRO'}  {nome}: {'publica' if passou else 'BLOQUEIA'}"
-              + (f"  ({falhas[0][:90]})" if falhas else ""))
+        com_aviso = passou and bool(comparacao)  # o aviso só vale quando publica
+        ok = passou == esperado_passa and com_aviso == esperado_aviso
+        estado = "publica com aviso" if passou and com_aviso else ("publica" if passou else "BLOQUEIA")
+        print(f"{'ok ' if ok else 'ERRO'}  {nome}: {estado}"
+              + (f"  ({(falhas or comparacao)[0][:90]})" if falhas or comparacao else ""))
         return ok
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
@@ -99,7 +101,7 @@ resultados = [
     rodar("presença veio vazia", False, esvaziar("presencas")),
     rodar("votações vieram vazias", False, esvaziar("votacoes")),
     rodar("só 3 vereadores ativos", False, poucos_vereadores),
-    rodar("matérias caíram de 60 para 20", False, cortar_materias),
+    rodar("matérias caíram de 60 para 20", True, cortar_materias, esperado_aviso=True),
     rodar("matérias quadruplicaram", False, dobrar_materias),
     rodar("autores não ligados a vereadores", False, autores_soltos, anterior=False),
     rodar("voto de quem não é vereador", False, voto_de_estranho),
@@ -110,5 +112,19 @@ resultados = [
     rodar("--forcar aceita queda grande", True, cortar_materias, forcar=True),
     rodar("--forcar não aceita presença vazia", False, esvaziar("presencas"), forcar=True),
 ]
+
+# A mensagem da comparação traz os ids que sumiram (para conferir na API).
+_tmp = pathlib.Path(tempfile.mkdtemp())
+try:
+    _velho, _novo = base(), base()
+    cortar_materias(_novo)
+    gravar(_velho, _tmp / "atual")
+    gravar(_novo, _tmp / "novo")
+    _, _, _, _comp = validar.validar(_tmp / "novo", _tmp / "atual")
+    _ok = bool(_comp) and "1020" in _comp[0] and "primeiros ids" in _comp[0]
+    print(f"{'ok ' if _ok else 'ERRO'}  comparação lista os ids que sumiram: {_comp[0][:110] if _comp else 'nada'}")
+    resultados.append(_ok)
+finally:
+    shutil.rmtree(_tmp, ignore_errors=True)
 print(f"\n{sum(resultados)} de {len(resultados)} testes como esperado")
 sys.exit(0 if all(resultados) else 1)
