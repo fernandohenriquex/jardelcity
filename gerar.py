@@ -10,6 +10,7 @@ import json
 import re
 import pathlib
 import sys
+import urllib.parse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from regras import (GRUPOS, NOME_GRUPO, classificar, extrair_lugares, norm,  # noqa: E402
@@ -21,6 +22,7 @@ PASTA_SAIDA = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else AQUI / "saida"
 CFG = json.loads((AQUI / "config.json").read_text(encoding="utf-8"))
 SAPL = CFG["sapl_url"].rstrip("/")
 CIDADE = CFG["cidade"]
+SITE_URL = (CFG.get("site_url") or "").rstrip("/")
 e = html.escape
 
 
@@ -142,11 +144,19 @@ GRUPOS_TAB = [x for x in GRUPOS if x[0] != "rotina"]
 
 
 def avatar(pid, nome):
-    """Foto do vereador só se o arquivo fotos/<id>.jpg (ou .png/.webp) existir no repositório; senão, iniciais."""
+    """Foto oficial do SAPL (campo `foto`, URL pública guardada na coleta); se não houver,
+    arquivo local fotos/<id>.jpg/.png/.webp; senão, iniciais."""
+    foto = PARL.get(pid, {}).get("foto")
+    if isinstance(foto, str) and foto.startswith(("http://", "https://")):
+        return f'<img class="av" src="{e(foto)}" alt="" width="64" height="64" loading="lazy">'
     for ext in ("jpg", "jpeg", "png", "webp"):
         if (AQUI / "fotos" / f"{pid}.{ext}").exists():
             return f'<img class="av" src="fotos/{pid}.{ext}" alt="" width="64" height="64" loading="lazy">'
     return f'<span class="av" aria-hidden="true">{e(iniciais(nome))}</span>'
+
+
+def link_whatsapp(texto):
+    return f'https://wa.me/?text={urllib.parse.quote(texto)}'
 
 
 def iniciais(nome):
@@ -211,6 +221,9 @@ def bloco_vereador(pid):
     segs = "".join(f'<i class="s-{gid}" style="flex:{len(por[gid])}"></i>' for gid, _, _ in GRUPOS_TAB if por[gid])
     seg = f'<div class="seg" aria-hidden="true">{segs}</div>' if soma else ""
     ver_div = (f'<a class="abrir mais-l" href="#v{pid}">Ver quando votou diferente ({len(meus_div)}) →</a>' if meus_div else "")
+    _wa_texto = (f"Radar {CIDADE}: {p['nome']} — {pct}% de presença e {n} propostas. "
+                 f"Veja o crachá completo:" + (f" {SITE_URL}#v{pid}" if SITE_URL else ""))
+    wa_html = f'<a class="share-wa" href="{e(link_whatsapp(_wa_texto))}" target="_blank" rel="noopener">Compartilhar no WhatsApp ↗</a>'
     return (f'<article class="v cr" id="v{pid}" {atrib}>'
             f'<div class="cr-top" style="background:{pastel}">{avatar(pid, p["nome"])}'
             f'<div><h3 class="nm">{e(p["nome"])}</h3><p class="tags">{partido}{status}</p></div></div>'
@@ -221,6 +234,7 @@ def bloco_vereador(pid):
             f'<h4>O que propôs até agora</h4>{seg}<ul class="gl">{linhas}</ul>{ver_div}'
             f'<details class="mais"><summary>Ver presença, votos e propostas, uma por uma</summary>'
             f'<div class="body"><h3>Presença</h3>{pres}<h3>Votos</h3>{votos}<h3>Propostas apresentadas</h3>{props}</div></details>'
+            f'{wa_html}'
             f'<a class="oficial" href="{e(SAPL)}/parlamentar/{pid}">Ficha oficial na Câmara ↗</a></article>')
 
 
@@ -286,11 +300,14 @@ def cartao_rep(chave, v, oculto):
     datas = [p["data"] for p in itens]
     periodo_rep = f"de {mes_ano(datas[0])} a {mes_ano(datas[-1])}" if mes_ano(datas[0]) != mes_ano(datas[-1]) else mes_ano(datas[0])
     qtd = f"{len(quem)} vereador pediu" if len(quem) == 1 else f"{len(quem)} vereadores pediram"
+    _wa_rep = (f"Radar {CIDADE}: {v['nome']} ({chave[1]}) foi pedido {len(itens)} vezes, "
+               f"de {br(datas[0])} a {br(datas[-1])}." + (f" Veja: {SITE_URL}#repetidos" if SITE_URL else ""))
     return (f'<article class="rc{" extra" if oculto else ""}"{" hidden" if oculto else ""}><div class="rc-n"><b>{len(itens)}</b><span>vezes</span></div>'
             f'<div class="rc-t"><h3>{e(v["nome"])}</h3><p><span class="tag">{e(chave[1])}</span> '
             f'<span class="meta">{qtd} · {periodo_rep}</span></p></div>'
             f'<details class="rc-d"><summary>Ver pedidos e cobrar →</summary>'
-            f'<ul class="props">{"".join(item_rep(p) for p in itens)}</ul></details></article>')
+            f'<ul class="props">{"".join(item_rep(p) for p in itens)}</ul>'
+            f'<p class="share-row"><a class="share-wa" href="{e(link_whatsapp(_wa_rep))}" target="_blank" rel="noopener">Compartilhar no WhatsApp ↗</a></p></details></article>')
 
 
 rep_ordenado = sorted(REP, key=lambda kv: -len(kv[1]["itens"]))
@@ -302,7 +319,78 @@ rep_html = (f'<div class="rc-grid">{rep_cards}</div>{rep_mais}' if REP else
             '<p class="vazio">Nenhum tipo de pedido apareceu mais de uma vez para o mesmo lugar no período.</p>')
 mesmo_html = lista_rep(MESMO) if MESMO else "<p class='vazio'>Nenhum.</p>"
 
+# ------------------------------------------------ novidades da semana e evolução por mês
+# Referência determinística: a data mais recente nos dados (não o dia da geração),
+# para a mesma coleta gerar sempre a mesma página.
+_datas_todas = [s["data"] for s in SESSOES] + [p["data"] for p in PROPS]
+REF_DATA = max(_datas_todas) if _datas_todas else desde
+try:
+    _ref = datetime.date.fromisoformat(REF_DATA)
+except ValueError:
+    _ref = datetime.date.fromisoformat(desde)
+_ini_semana = (_ref - datetime.timedelta(days=6)).isoformat()
+NOV_PROPS = sorted((p for p in PROPS if p["data"] >= _ini_semana), key=lambda x: x["data"], reverse=True)
+NOV_SESSOES = [s for s in SESSOES if s["data"] >= _ini_semana]
+NOV_VOTACOES = sorted((v for v in VOTACOES if SESS[v["sessao"]]["data"] >= _ini_semana),
+                      key=lambda v: SESS[v["sessao"]]["data"], reverse=True)
+_nov_props_html = "".join(bloco_proposta(p) for p in NOV_PROPS[:10]) or "<li>Nenhuma proposta nova na semana.</li>"
+_nov_sess_html = "".join(
+    f'<li><span class="when">{link(resumo(s["id"]), br(s["data"]))}</span><span class="what">{e(s["titulo"])}</span></li>'
+    for s in NOV_SESSOES[:10]) or "<li>Nenhuma sessão na semana.</li>"
+_nov_vot_html = "".join(bloco_votacao(v, com_nomes=False) for v in NOV_VOTACOES[:5]) or "<li>Nenhuma votação nominal na semana.</li>"
+NOVIDADES_HTML = (
+    f'<p class="small">De {br(_ini_semana)} a {br(REF_DATA)} (últimos 7 dias com dados conferidos): '
+    f'<b>{len(NOV_PROPS)}</b> proposta(s) de vereador, <b>{len(NOV_SESSOES)}</b> sessão(ões) e '
+    f'<b>{len(NOV_VOTACOES)}</b> votação(ões) nominal(is).</p>'
+    f'<h3>Propostas novas</h3><ul class="props">{_nov_props_html}</ul>'
+    f'<h3>Sessões da semana</h3><ul class="sessions">{_nov_sess_html}</ul>'
+    f'<h3>Votações da semana</h3><ul class="splits">{_nov_vot_html}</ul>')
+
+# evolução por mês: propostas (CONTA) por mês + presença média registrada por mês
+def _meses_entre(a_iso, b_iso):
+    a = datetime.date.fromisoformat(a_iso); b = datetime.date.fromisoformat(b_iso)
+    out, cur = [], datetime.date(a.year, a.month, 1)
+    while cur <= b:
+        out.append(cur.strftime("%Y-%m"))
+        cur = datetime.date(cur.year + (cur.month // 12), cur.month % 12 + 1, 1)
+    return out
+
+MESES_EVO = _meses_entre(desde, REF_DATA)
+_props_mes = collections.Counter(p["data"][:7] for p in CONTA)
+_sess_mes = collections.defaultdict(list)
+for _s in SESSOES_COM_PRESENCA:
+    _sess_mes[_s["data"][:7]].append(_s["id"])
+_max_props_mes = max(_props_mes.values(), default=1) or 1
+_evo_barras, _evo_pres = "", []
+for _mk in MESES_EVO:
+    _c = _props_mes.get(_mk, 0)
+    _h = max(2, round(100 * _c / _max_props_mes))
+    _label = f"{MESES[int(_mk[5:7]) - 1]} {str(_mk[:4])[2:]}"
+    _evo_barras += (f'<div class="evo-m"><span class="evo-n">{_c}</span>'
+                    f'<i class="evo-bar" style="height:{_h}%"></i><span class="evo-l">{_label}</span></div>')
+    _ids = _sess_mes.get(_mk, [])
+    if _ids and VER:
+        _taxa = round(100 * sum(len(PRES.get(i, ())) for i in _ids) / (len(_ids) * len(VER)))
+        _evo_pres.append(f"{_label} {_taxa}%")
+    else:
+        _evo_pres.append(f"{_label} —")
+EVOLUCAO_HTML = (
+    f'<div class="evo" role="img" aria-label="Propostas por mês: ' +
+    ", ".join(f"{_mk} {_props_mes.get(_mk, 0)}" for _mk in MESES_EVO) + '">' + _evo_barras + "</div>"
+    + f'<p class="small">Propostas com vereador como autor (sem papéis de rotina), por mês. '
+      f'Presença média registrada por mês: {" · ".join(_evo_pres)}.</p>')
+
 # --------------------------------------------------------- partes da página
+# Aviso de dados incompletos: o validar.py deixa aviso.txt na pasta dos dados
+# novos quando só a comparação com a versão anterior falha. O site
+# publica mesmo assim, mas mostra o aviso no topo.
+AVISO = ""
+_arq_aviso = PASTA_DADOS / "aviso.txt"
+if _arq_aviso.exists():
+    _linhas = [l.strip() for l in _arq_aviso.read_text(encoding="utf-8").splitlines() if l.strip()]
+    _itens = "".join(f"<li>{e(l)}</li>" for l in _linhas)
+    AVISO = (f'<div class="aviso" role="alert"><p><b>Atenção: esta atualização veio com dados incompletos.</b></p>'
+             f'<ul>{_itens}</ul><p>Os números abaixo podem estar incompletos. Na próxima atualização o robô tenta de novo.</p></div>')
 agora_utc = datetime.datetime.now(datetime.timezone.utc)
 agora_br = agora_utc - datetime.timedelta(hours=3)
 agora = agora_br.strftime("%d/%m/%Y")
@@ -388,7 +476,11 @@ PAGINA = f"""<title>Radar {e(CIDADE)}</title>
 <li class="t-lei"><b>{n(POR_GRUPO["lei"])}</b><span>{link(URL_MATERIAS, "propostas de lei")} até agora</span></li></ul>
 <p class="atual">Última conferência na Câmara: {conferido} (horário de Brasília). O robô volta lá todo dia de madrugada.
 Este site mostra só dados da Câmara. Não dá nota e não dá opinião.</p>
+{AVISO}
 </header>
+
+<section aria-labelledby="novidades"><p class="kick">Novidade</p><h2 id="novidades">Novidades da semana</h2>
+{NOVIDADES_HTML}</section>
 
 <section aria-labelledby="buscaH"><p class="kick">Comece por aqui</p><h2 id="buscaH">O que pediram pelo seu bairro?</h2>
 <p class="small">Digite o bairro ou a rua. Sem nada digitado, você vê a cidade inteira. Funciona sem acento.</p>
@@ -414,6 +506,10 @@ Este site mostra só dados da Câmara. Não dá nota e não dá opinião.</p>
 <div class="seg seg-g" aria-hidden="true">{barra}</div>
 <div class="gcs">{cartoes_grupo}</div>
 <div id="lista-grupo" class="painel" hidden></div></section>
+
+<section aria-labelledby="evolucao"><p class="kick">Ao longo do tempo</p><h2 id="evolucao">Evolução por mês</h2>
+<p class="small">A Câmara está produzindo mais ou menos? As barras contam as propostas de vereadores mês a mês, desde {desde_txt}.</p>
+{EVOLUCAO_HTML}</section>
 
 <section aria-labelledby="vereadores"><p class="kick">Um por um</p><h2 id="vereadores">Os {len(VER)} vereadores</h2>
 <p class="small">Até agora, em {pct_iguais} de cada 100 votações todos votaram igual. Toque nos números do crachá para ver os detalhes.</p>
@@ -441,7 +537,7 @@ Este site mostra só dados da Câmara. Não dá nota e não dá opinião.</p>
 <article><h3>Homenagem ou trabalho</h3><p>O site separa cada proposta pelo tipo e pelas palavras do texto oficial, com a mesma regra para todos. Abra qualquer grupo, leia uma por uma e tire a sua conclusão.</p></article>
 <article><h3>Pedido não é obra feita</h3><p>Um pedido de melhoria é só um pedido. O sistema da Câmara não informa se a Prefeitura atendeu.</p></article>
 <article><h3>Votos</h3><p>Só entram as votações em que o sistema registra o voto de cada vereador: {n(len(VOTACOES))} desde {desde_txt}. Em {n(votos_iguais)} delas, todos votaram igual.</p></article>
-<article><h3>Atualização</h3><p>O robô confere a Câmara todo dia de madrugada. Se a coleta vier incompleta ou estranha, o site não é trocado e continua com a última versão boa.</p></article>
+<article><h3>Atualização</h3><p>O robô confere a Câmara todo dia de madrugada. Se a coleta vier incoerente (dados vazios, datas estranhas, ids repetidos), o site não é trocado e continua com a última versão boa. Se só a comparação com a versão anterior falhar (algum dado sumiu ou cresceu demais), o site publica mesmo assim, com um aviso no topo informando o que está incompleto.</p></article>
 <article><h3>Achou um erro?</h3><p>Abra a ficha oficial pelo link do crachá e compare. Se a Câmara corrigir o registro, o número daqui muda na atualização seguinte. Se a diferença continuar, o erro pode estar em como este site agrupa os dados.</p></article></div></section>
 
 <section aria-labelledby="regra"><h2 id="regra">Como agrupamos as propostas</h2>
