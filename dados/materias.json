@@ -664,6 +664,15 @@
   "autores": []
  },
  {
+  "id": 5368,
+  "tipo": "Projeto de Lei do Executivo",
+  "numero": 68,
+  "ano": 2026,
+  "ementa": "DISPÕE SOBRE ABERTURA DE CRÉDITO ESPECIAL NA LEI OR«AMENT£RIA Nº. 5170, DE 25 DE NOVEMBRO DE 2025, QUE ESPECIFICA",
+  "data": "2026-12-04",
+  "autores": []
+ },
+ {
   "id": 4521,
   "tipo": "Projeto de Lei do Legislativo",
   "numero": 1,
@@ -4699,6 +4708,15 @@
   "ano": 2026,
   "ementa": "Ofício nº 253-2026-Exe - urgência e sessão extraordinária - PL 67/2026-Exe.",
   "data": "2026-11-27",
+  "autores": []
+ },
+ {
+  "id": 5369,
+  "tipo": "Requerimento de Regime de Urgência",
+  "numero": 68,
+  "ano": 2026,
+  "ementa": "Ofício 256-2026-Exe - urgência e sessão extraordinária - PL 68-2026-Exe.",
+  "data": "2026-12-04",
   "autores": []
  },
  {
