@@ -3,8 +3,11 @@
 
 Uso:  python3 validar.py <dados_novos> [<dados_da_ultima_versao_boa>] [--forcar]
 
-Sai com código 0 se pode publicar e 1 se não pode. Escreve o relatório na tela e,
-no GitHub, no resumo da execução.
+Sai com código 0 se pode publicar, 1 se não pode e 2 se pode publicar com
+aviso (só a comparação com a versão anterior falhou: algum dado sumiu ou
+cresceu demais). No caso 2, escreve um arquivo aviso.txt na pasta dos dados
+novos, e o site mostra o aviso no topo. Escreve o relatório na tela e, no
+GitHub, no resumo da execução.
 
 --forcar pula só a comparação com a versão anterior (queda ou salto grande nos
 números). Os testes de coerência dos dados nunca são pulados.
@@ -41,8 +44,11 @@ def ler(pasta, nome):
 
 
 def validar(novos, atuais=None, forcar=False):
-    """Devolve (falhas, avisos, passou). Cada item é um texto."""
-    falhas, avisos, passou = [], [], []
+    """Devolve (falhas, avisos, passou, comparacao).
+    falhas: testes de coerência que reprovaram (bloqueiam a publicação).
+    comparacao: só a comparação com a versão anterior reprovou (publica com
+    aviso, código 2). Cada item é um texto."""
+    falhas, avisos, passou, comparacao = [], [], [], []
     L = LIMITES
 
     def teste(cond, ok, erro):
@@ -56,12 +62,12 @@ def validar(novos, atuais=None, forcar=False):
         except (ValueError, OSError) as ex:
             falhas.append(f"{nome}: {ex}")
     if falhas:
-        return falhas, avisos, passou
+        return falhas, avisos, passou, comparacao
     for nome in ARQUIVOS:
         teste(len(dados[nome]) > 0, f"{nome}: {len(dados[nome])} registros",
               f"{nome}: veio vazio (a coleta desse dado não funcionou)")
     if falhas:
-        return falhas, avisos, passou
+        return falhas, avisos, passou, comparacao
 
     parl, sess, mats, pres, vots = (dados[n] for n in ARQUIVOS)
     desde = CFG.get("desde", "0000-00-00")
@@ -155,12 +161,15 @@ def validar(novos, atuais=None, forcar=False):
                 if forcar:
                     avisos.append(f"{msg} ({motivo}; aceito por --forcar)")
                 else:
-                    falhas.append(f"{msg}: {motivo}")
+                    # Só a comparação falhou: os dados são coerentes, mas algum
+                    # arquivo encolheu ou cresceu demais. Publica com aviso em
+                    # vez de travar o site inteiro (código de saída 2).
+                    comparacao.append(f"{msg}: {motivo}")
             else:
                 passou.append(msg)
     else:
         avisos.append("não há versão anterior para comparar (primeira rodada)")
-    return falhas, avisos, passou
+    return falhas, avisos, passou, comparacao
 
 
 def main(argv):
@@ -168,18 +177,38 @@ def main(argv):
     pos = [a for a in argv if not a.startswith("--")]
     if not pos:
         print(__doc__)
-        return 2
-    falhas, avisos, passou = validar(pos[0], pos[1] if len(pos) > 1 else None, forcar)
+        return 1  # sem pasta de dados não há o que validar: bloquear
+    falhas, avisos, passou, comparacao = validar(pos[0], pos[1] if len(pos) > 1 else None, forcar)
     linhas = ["# Verificação dos dados", ""]
-    linhas += [f"✔ {t}" for t in passou] + [f"⚠ {t}" for t in avisos] + [f"✘ {t}" for t in falhas]
-    linhas += ["", "RESULTADO: " + ("NÃO PUBLICAR. O site fica com a última versão boa." if falhas else "pode publicar.")]
+    linhas += [f"✔ {t}" for t in passou] + [f"⚠ {t}" for t in avisos]
+    linhas += [f"⚠ {t} (só a comparação com a versão anterior falhou: publica com aviso)" for t in comparacao]
+    linhas += [f"✘ {t}" for t in falhas]
+    aviso_arq = pathlib.Path(pos[0]) / "aviso.txt"
+    if falhas:
+        resultado = "NÃO PUBLICAR. O site fica com a última versão boa."
+        codigo = 1
+    elif comparacao:
+        resultado = "pode publicar COM AVISO: a comparação com a versão anterior falhou."
+        codigo = 2
+        aviso_arq.write_text(
+            "Nesta atualização, a comparação com a versão anterior falhou:\n"
+            + "\n".join(f"- {t}" for t in comparacao)
+            + "\nOs números abaixo podem estar incompletos. Os dados em si passaram "
+              "em todos os testes de coerência.\n",
+            encoding="utf-8")
+    else:
+        resultado = "pode publicar."
+        codigo = 0
+        if aviso_arq.exists():  # não deixar aviso velho numa pasta reutilizada
+            aviso_arq.unlink()
+    linhas += ["", "RESULTADO: " + resultado]
     texto = "\n".join(linhas)
     print(texto)
     resumo = os.environ.get("GITHUB_STEP_SUMMARY")
     if resumo:
         with open(resumo, "a", encoding="utf-8") as f:
             f.write(texto.replace("\n", "  \n") + "\n")
-    return 1 if falhas else 0
+    return codigo
 
 
 if __name__ == "__main__":
