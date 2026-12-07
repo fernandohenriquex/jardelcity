@@ -1,5 +1,26 @@
 [
  {
+  "id": 1793,
+  "sessao": 179,
+  "titulo": "Requerimento verbal - Plenário nº 1 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "16": "Sim",
+   "2": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "7": "Sim",
+   "4": "Sim",
+   "9": "Sim",
+   "21": "Sim",
+   "22": "Sim",
+   "20": "Sim",
+   "17": "Sim",
+   "8": "Sim",
+   "19": "Sim"
+  }
+ },
+ {
   "id": 1794,
   "sessao": 179,
   "titulo": "Requerimento verbal - Plenário nº 2 de 2025",
@@ -525,6 +546,27 @@
   }
  },
  {
+  "id": 1823,
+  "sessao": 180,
+  "titulo": "Requerimento nº 2 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 1824,
   "sessao": 181,
   "titulo": "Dispensa da leitura das correspondências nº 1 de 2025",
@@ -630,24 +672,24 @@
   }
  },
  {
-  "id": 1832,
+  "id": 1831,
   "sessao": 181,
-  "titulo": "Projeto de Lei do Executivo nº 5 de 2025",
+  "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Exe nº 5 de 2025",
   "resultado": "Aprovado",
   "votos": {
-   "9": "Sim",
-   "10": "Sim",
-   "4": "Sim",
-   "2": "Sim",
-   "18": "Sim",
-   "19": "Sim",
-   "7": "Sim",
-   "22": "Sim",
-   "8": "Sim",
    "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
    "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
    "16": "Sim",
-   "21": "Sim"
+   "21": "Sim",
+   "4": "Sim"
   }
  },
  {
@@ -672,6 +714,27 @@
   }
  },
  {
+  "id": 1834,
+  "sessao": 181,
+  "titulo": "Requerimento de Regime de Urgência nº 8 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "10": "Sim",
+   "20": "Sim",
+   "4": "Sim",
+   "8": "Não",
+   "2": "Sim",
+   "21": "Sim",
+   "7": "Sim",
+   "9": "Sim",
+   "16": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "18": "Sim",
+   "22": "Sim"
+  }
+ },
+ {
   "id": 1835,
   "sessao": 181,
   "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 2 de 2025",
@@ -690,6 +753,27 @@
    "20": "Sim",
    "17": "Sim",
    "8": "Sim"
+  }
+ },
+ {
+  "id": 1836,
+  "sessao": 181,
+  "titulo": "Requerimento nº 3 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
   }
  },
  {
@@ -1302,6 +1386,27 @@
   }
  },
  {
+  "id": 1867,
+  "sessao": 182,
+  "titulo": "Requerimento nº 29 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 1868,
   "sessao": 182,
   "titulo": "Requerimento nº 30 de 2025",
@@ -1323,51 +1428,9 @@
   }
  },
  {
-  "id": 1869,
-  "sessao": 182,
-  "titulo": "Requerimento nº 31 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 1870,
   "sessao": 182,
   "titulo": "Requerimento nº 32 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 1871,
-  "sessao": 182,
-  "titulo": "Requerimento nº 33 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -1410,6 +1473,27 @@
   "id": 1873,
   "sessao": 182,
   "titulo": "Requerimento nº 35 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
+  "id": 1874,
+  "sessao": 182,
+  "titulo": "Requerimento nº 36 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -1848,27 +1932,6 @@
   }
  },
  {
-  "id": 1897,
-  "sessao": 184,
-  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 3 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "7": "Sim",
-   "4": "Sim",
-   "19": "Sim",
-   "18": "Sim",
-   "10": "Sim",
-   "8": "Sim",
-   "9": "Sim",
-   "20": "Sim",
-   "17": "Sim",
-   "21": "Sim",
-   "16": "Sim",
-   "2": "Sim",
-   "22": "Sim"
-  }
- },
- {
   "id": 1898,
   "sessao": 184,
   "titulo": "Parecer Justiça e Redação - PRes - Leg nº 1 de 2025",
@@ -1932,27 +1995,6 @@
   }
  },
  {
-  "id": 1901,
-  "sessao": 184,
-  "titulo": "Requerimento de Regime de Urgência nº 9 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "9": "Sim",
-   "7": "Sim",
-   "16": "Sim",
-   "18": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "2": "Sim",
-   "4": "Sim",
-   "21": "Sim",
-   "10": "Sim",
-   "22": "Sim",
-   "17": "Sim"
-  }
- },
- {
   "id": 1902,
   "sessao": 184,
   "titulo": "Dilação de Prazo nº 1 de 2025",
@@ -1998,6 +2040,27 @@
   "id": 1904,
   "sessao": 184,
   "titulo": "Requerimento nº 49 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
+  "id": 1905,
+  "sessao": 184,
+  "titulo": "Requerimento nº 50 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -2100,6 +2163,27 @@
   }
  },
  {
+  "id": 1911,
+  "sessao": 185,
+  "titulo": "Projeto de Lei do Executivo nº 9 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "9": "Sim",
+   "21": "Sim",
+   "8": "Sim",
+   "4": "Sim",
+   "2": "Sim",
+   "7": "Sim",
+   "18": "Sim",
+   "16": "Sim",
+   "22": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim"
+  }
+ },
+ {
   "id": 1912,
   "sessao": 186,
   "titulo": "Dispensa da leitura das correspondências nº 4 de 2025",
@@ -2180,26 +2264,6 @@
   }
  },
  {
-  "id": 1917,
-  "sessao": 186,
-  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 2 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "7": "Sim",
-   "2": "Sim",
-   "17": "Sim",
-   "18": "Sim",
-   "9": "Sim",
-   "4": "Sim",
-   "20": "Sim",
-   "22": "Sim",
-   "21": "Sim",
-   "19": "Sim",
-   "8": "Sim",
-   "10": "Sim"
-  }
- },
- {
   "id": 1918,
   "sessao": 186,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 7 de 2025",
@@ -2260,6 +2324,26 @@
   }
  },
  {
+  "id": 1921,
+  "sessao": 186,
+  "titulo": "Parecer Educação Cultura e Esporte - PL - Exe nº 7 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 1922,
   "sessao": 186,
   "titulo": "Substitutivo - Executivo nº 7 de 2025",
@@ -2297,6 +2381,26 @@
    "22": "Sim",
    "10": "Sim",
    "21": "Sim"
+  }
+ },
+ {
+  "id": 1924,
+  "sessao": 186,
+  "titulo": "Parecer Justiça e Redação - PRes - Leg nº 2 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "21": "Sim",
+   "4": "Sim"
   }
  },
  {
@@ -2520,6 +2624,26 @@
   }
  },
  {
+  "id": 1936,
+  "sessao": 187,
+  "titulo": "Dispensa da leitura de pareceres das Com. Permanen nº 1 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "19": "Sim",
+   "18": "Sim",
+   "10": "Sim",
+   "9": "Sim",
+   "21": "Sim",
+   "8": "Sim",
+   "17": "Sim",
+   "7": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "2": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 1937,
   "sessao": 187,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 6 de 2025",
@@ -2560,23 +2684,23 @@
   }
  },
  {
-  "id": 1940,
+  "id": 1939,
   "sessao": 187,
-  "titulo": "Requerimento de Regime de Urgência nº 14 de 2025",
+  "titulo": "Projeto de Lei do Executivo nº 6 de 2025",
   "resultado": "Aprovado",
   "votos": {
+   "8": "Sim",
+   "7": "Sim",
    "10": "Sim",
+   "9": "Sim",
    "18": "Sim",
    "2": "Sim",
-   "4": "Sim",
-   "7": "Sim",
-   "21": "Sim",
    "19": "Sim",
-   "22": "Sim",
-   "8": "Sim",
+   "16": "Sim",
    "17": "Sim",
-   "9": "Sim",
-   "16": "Sim"
+   "21": "Sim",
+   "22": "Sim",
+   "4": "Sim"
   }
  },
  {
@@ -2717,6 +2841,46 @@
    "16": "Sim",
    "21": "Sim",
    "4": "Sim"
+  }
+ },
+ {
+  "id": 1948,
+  "sessao": 188,
+  "titulo": "Dispensa de Parecer - Comissão Permanente/Temp nº 2 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "21": "Sim",
+   "2": "Sim",
+   "18": "Sim",
+   "8": "Sim",
+   "7": "Sim",
+   "4": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "22": "Sim",
+   "9": "Sim",
+   "16": "Sim"
+  }
+ },
+ {
+  "id": 1949,
+  "sessao": 188,
+  "titulo": "Projeto de Lei do Executivo nº 14 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "7": "Sim",
+   "2": "Sim",
+   "18": "Sim",
+   "4": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "10": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "9": "Sim",
+   "17": "Sim",
+   "22": "Sim"
   }
  },
  {
@@ -3182,27 +3346,6 @@
   }
  },
  {
-  "id": 1976,
-  "sessao": 191,
-  "titulo": "Parecer Fin. Orç. Con. Plan - Emen Lei Orgân - Exe nº 1 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 1977,
   "sessao": 191,
   "titulo": "Projeto de Emenda Constitucional - Exe nº 1 de 2025",
@@ -3329,9 +3472,9 @@
   }
  },
  {
-  "id": 1985,
+  "id": 1986,
   "sessao": 192,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 12 de 2025",
+  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 12 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -3452,6 +3595,27 @@
    "16": "Sim",
    "21": "Sim",
    "4": "Sim"
+  }
+ },
+ {
+  "id": 1994,
+  "sessao": 194,
+  "titulo": "Dispensa de Parecer - Comissão Permanente/Temp nº 4 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "2": "Sim",
+   "20": "Sim",
+   "10": "Sim",
+   "19": "Sim",
+   "22": "Sim",
+   "18": "Sim",
+   "9": "Sim",
+   "4": "Sim",
+   "16": "Sim",
+   "8": "Sim",
+   "17": "Sim",
+   "7": "Sim",
+   "21": "Sim"
   }
  },
  {
@@ -3605,27 +3769,6 @@
   "id": 2004,
   "sessao": 193,
   "titulo": "Parecer Fin. Orç. Con. Plan - PL - Leg nº 3 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2005,
-  "sessao": 193,
-  "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Leg nº 3 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -3956,26 +4099,6 @@
   }
  },
  {
-  "id": 2026,
-  "sessao": 195,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 11 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 2027,
   "sessao": 195,
   "titulo": "Emenda verbal com dispensa parecer das comissões nº 2 de 2025",
@@ -4053,26 +4176,6 @@
    "17": "Sim",
    "22": "Sim",
    "8": "Sim"
-  }
- },
- {
-  "id": 2031,
-  "sessao": 195,
-  "titulo": "Projeto de Lei do Executivo nº 11 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "8": "Sim",
-   "10": "Sim",
-   "21": "Sim",
-   "9": "Sim",
-   "20": "Sim",
-   "4": "Sim",
-   "18": "Sim",
-   "7": "Sim",
-   "16": "Sim",
-   "17": "Sim",
-   "22": "Sim",
-   "2": "Sim"
   }
  },
  {
@@ -4601,9 +4704,9 @@
   }
  },
  {
-  "id": 2063,
+  "id": 2062,
   "sessao": 197,
-  "titulo": "Requerimento nº 74 de 2025",
+  "titulo": "Requerimento nº 73 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -4622,9 +4725,9 @@
   }
  },
  {
-  "id": 2064,
+  "id": 2063,
   "sessao": 197,
-  "titulo": "Requerimento nº 75 de 2025",
+  "titulo": "Requerimento nº 74 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -4664,9 +4767,51 @@
   }
  },
  {
+  "id": 2066,
+  "sessao": 198,
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 9 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "8": "Sim",
+   "7": "Sim",
+   "4": "Sim",
+   "16": "Sim",
+   "10": "Sim",
+   "22": "Sim",
+   "18": "Sim",
+   "9": "Sim",
+   "2": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "21": "Sim"
+  }
+ },
+ {
   "id": 2067,
   "sessao": 198,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 22 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
+  "id": 2068,
+  "sessao": 198,
+  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 22 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -4916,6 +5061,27 @@
   }
  },
  {
+  "id": 2082,
+  "sessao": 199,
+  "titulo": "Requerimento verbal - Plenário nº 20 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "8": "Sim",
+   "18": "Sim",
+   "7": "Sim",
+   "17": "Sim",
+   "20": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "10": "Sim",
+   "4": "Sim",
+   "21": "Sim",
+   "19": "Sim",
+   "2": "Sim"
+  }
+ },
+ {
   "id": 2084,
   "sessao": 199,
   "titulo": "Veto nº 1 de 2025",
@@ -4958,9 +5124,9 @@
   }
  },
  {
-  "id": 2086,
+  "id": 2087,
   "sessao": 199,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 18 de 2025",
+  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 18 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -4997,27 +5163,6 @@
    "16": "Sim",
    "21": "Sim",
    "4": "Sim"
-  }
- },
- {
-  "id": 2089,
-  "sessao": 199,
-  "titulo": "Projeto de Lei do Executivo nº 18 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "7": "Sim",
-   "10": "Sim",
-   "4": "Sim",
-   "18": "Sim",
-   "20": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "17": "Sim",
-   "8": "Sim",
-   "2": "Sim",
-   "19": "Sim",
-   "16": "Sim",
-   "21": "Sim"
   }
  },
  {
@@ -5273,27 +5418,6 @@
   }
  },
  {
-  "id": 2103,
-  "sessao": 200,
-  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 13 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "19": "Sim",
-   "20": "Sim",
-   "7": "Sim",
-   "17": "Sim",
-   "21": "Sim",
-   "22": "Sim",
-   "8": "Sim",
-   "16": "Sim",
-   "2": "Sim",
-   "4": "Sim",
-   "10": "Sim",
-   "9": "Sim",
-   "18": "Sim"
-  }
- },
- {
   "id": 2104,
   "sessao": 200,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 24 de 2025",
@@ -5378,9 +5502,9 @@
   }
  },
  {
-  "id": 2109,
+  "id": 2110,
   "sessao": 200,
-  "titulo": "Parecer Justiça e Redação - PRes - Leg nº 4 de 2025",
+  "titulo": "Parecer Fin. Orç. Con. Plan - PRes - Leg nº 4 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -5693,6 +5817,27 @@
   }
  },
  {
+  "id": 2126,
+  "sessao": 201,
+  "titulo": "Parecer Justiça e Redação - PL - Exe nº 21 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 2127,
   "sessao": 201,
   "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 21 de 2025",
@@ -5840,24 +5985,24 @@
   }
  },
  {
-  "id": 2137,
+  "id": 2135,
   "sessao": 203,
-  "titulo": "Requerimento de Regime de Urgência nº 27 de 2025",
+  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 11 de 2025",
   "resultado": "Aprovado",
   "votos": {
-   "20": "Sim",
-   "8": "Sim",
-   "10": "Sim",
-   "18": "Sim",
+   "7": "Sim",
    "4": "Sim",
-   "19": "Sim",
-   "21": "Sim",
-   "9": "Sim",
-   "16": "Sim",
-   "17": "Sim",
-   "22": "Sim",
    "2": "Sim",
-   "7": "Sim"
+   "18": "Sim",
+   "9": "Sim",
+   "17": "Sim",
+   "20": "Sim",
+   "21": "Sim",
+   "22": "Sim",
+   "10": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "16": "Sim"
   }
  },
  {
@@ -5963,6 +6108,27 @@
    "7": "Sim",
    "17": "Sim",
    "20": "Sim"
+  }
+ },
+ {
+  "id": 2143,
+  "sessao": 203,
+  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 12 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "16": "Sim",
+   "7": "Sim",
+   "2": "Sim",
+   "19": "Sim",
+   "22": "Sim",
+   "4": "Sim",
+   "8": "Sim",
+   "21": "Sim",
+   "17": "Sim",
+   "18": "Sim",
+   "9": "Sim",
+   "20": "Sim",
+   "10": "Sim"
   }
  },
  {
@@ -6173,48 +6339,6 @@
    "19": "Sim",
    "22": "Sim",
    "2": "Sim"
-  }
- },
- {
-  "id": 2155,
-  "sessao": 202,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 27 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2156,
-  "sessao": 202,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 27 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
   }
  },
  {
@@ -6575,24 +6699,24 @@
   }
  },
  {
-  "id": 2177,
-  "sessao": 205,
-  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 17 de 2025",
+  "id": 2176,
+  "sessao": 204,
+  "titulo": "Requerimento verbal - fala dos inscritos- Plenário nº 4 de 2025",
   "resultado": "Aprovado",
   "votos": {
-   "7": "Sim",
-   "20": "Sim",
+   "10": "Não",
+   "9": "Não",
+   "20": "Não",
    "4": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "18": "Sim",
-   "17": "Sim",
    "16": "Sim",
-   "10": "Sim",
-   "21": "Sim",
-   "22": "Sim",
+   "18": "Sim",
    "2": "Sim",
-   "9": "Sim"
+   "7": "Sim",
+   "21": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "22": "Sim",
+   "8": "Não"
   }
  },
  {
@@ -6743,6 +6867,27 @@
   }
  },
  {
+  "id": 2185,
+  "sessao": 205,
+  "titulo": "Emenda verbal - Plenário nº 10 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "18": "Sim",
+   "21": "Sim",
+   "4": "Sim",
+   "22": "Sim",
+   "9": "Sim",
+   "10": "Sim",
+   "2": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "8": "Sim",
+   "7": "Sim",
+   "16": "Sim"
+  }
+ },
+ {
   "id": 2186,
   "sessao": 205,
   "titulo": "Emenda verbal - Plenário nº 11 de 2025",
@@ -6848,6 +6993,27 @@
   }
  },
  {
+  "id": 2195,
+  "sessao": 206,
+  "titulo": "Requerimento de Regime de Urgência nº 40 de 2025",
+  "resultado": "Rejeitado",
+  "votos": {
+   "20": "Não",
+   "4": "Não",
+   "7": "Não",
+   "9": "Não",
+   "10": "Sim",
+   "22": "Não",
+   "21": "Não",
+   "2": "Não",
+   "19": "Não",
+   "17": "Não",
+   "16": "Não",
+   "18": "Não",
+   "8": "Não"
+  }
+ },
+ {
   "id": 2196,
   "sessao": 206,
   "titulo": "Requerimento de Regime de Urgência nº 43 de 2025",
@@ -6890,9 +7056,9 @@
   }
  },
  {
-  "id": 2198,
+  "id": 2199,
   "sessao": 206,
-  "titulo": "Requerimento nº 92 de 2025",
+  "titulo": "Requerimento nº 93 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -6911,9 +7077,9 @@
   }
  },
  {
-  "id": 2199,
+  "id": 2200,
   "sessao": 206,
-  "titulo": "Requerimento nº 93 de 2025",
+  "titulo": "Requerimento nº 94 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -7163,24 +7329,24 @@
   }
  },
  {
-  "id": 2214,
+  "id": 2212,
   "sessao": 207,
-  "titulo": "PROJ. DE DECRETO LEGISLATIVO - Rejeição de Contas nº 1 de 2025",
-  "resultado": "Rejeitado",
+  "titulo": "Parecer Comissão de Justiça e Redação - PDec - Leg nº 1 de 2025",
+  "resultado": "Aprovado",
   "votos": {
-   "20": "Sim",
-   "7": "Não",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Não",
-   "10": "Não",
-   "18": "Sim",
-   "2": "Não",
-   "9": "Sim",
-   "22": "Sim",
    "16": "Sim",
-   "21": "Sim",
-   "4": "Não"
+   "19": "Sim",
+   "10": "Sim",
+   "20": "Sim",
+   "4": "Sim",
+   "8": "Sim",
+   "9": "Sim",
+   "7": "Sim",
+   "2": "Sim",
+   "17": "Sim",
+   "18": "Sim",
+   "22": "Sim",
+   "21": "Sim"
   }
  },
  {
@@ -7244,27 +7410,6 @@
    "21": "Sim",
    "8": "Sim",
    "20": "Sim"
-  }
- },
- {
-  "id": 2220,
-  "sessao": 208,
-  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 18 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "21": "Sim",
-   "19": "Sim",
-   "4": "Sim",
-   "18": "Sim",
-   "22": "Sim",
-   "8": "Sim",
-   "20": "Sim",
-   "16": "Sim",
-   "9": "Sim",
-   "2": "Sim",
-   "7": "Sim",
-   "10": "Sim",
-   "17": "Sim"
   }
  },
  {
@@ -7352,30 +7497,51 @@
   }
  },
  {
-  "id": 2227,
+  "id": 2225,
   "sessao": 208,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 32 de 2025",
+  "titulo": "Requerimento de Regime de Urgência nº 32 de 2025",
   "resultado": "Aprovado",
   "votos": {
-   "20": "Sim",
    "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
    "2": "Sim",
    "9": "Sim",
+   "8": "Sim",
+   "17": "Sim",
+   "18": "Sim",
+   "20": "Sim",
+   "4": "Sim",
+   "21": "Sim",
    "22": "Sim",
    "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
+   "10": "Sim",
+   "19": "Sim"
   }
  },
  {
-  "id": 2228,
+  "id": 2226,
   "sessao": 208,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 32 de 2025",
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 19 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "16": "Sim",
+   "9": "Sim",
+   "19": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "21": "Sim",
+   "20": "Sim",
+   "2": "Sim",
+   "10": "Sim",
+   "4": "Sim",
+   "18": "Sim",
+   "22": "Sim",
+   "17": "Sim"
+  }
+ },
+ {
+  "id": 2227,
+  "sessao": 208,
+  "titulo": "Parecer Justiça e Redação - PL - Exe nº 32 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -7621,6 +7787,27 @@
    "22": "Sim",
    "21": "Sim",
    "10": "Sim",
+   "19": "Sim"
+  }
+ },
+ {
+  "id": 2242,
+  "sessao": 209,
+  "titulo": "Requerimento de Regime de Urgência nº 44 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "2": "Sim",
+   "20": "Não",
+   "4": "Sim",
+   "21": "Sim",
+   "10": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "18": "Não",
+   "7": "Sim",
+   "17": "Sim",
+   "16": "Sim",
+   "8": "Não",
    "19": "Sim"
   }
  },
@@ -8276,6 +8463,27 @@
   }
  },
  {
+  "id": 2277,
+  "sessao": 210,
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 20 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "16": "Sim",
+   "21": "Sim",
+   "2": "Sim",
+   "4": "Sim",
+   "7": "Sim",
+   "18": "Sim",
+   "9": "Sim",
+   "19": "Sim",
+   "10": "Sim",
+   "20": "Sim",
+   "22": "Sim",
+   "17": "Sim",
+   "8": "Sim"
+  }
+ },
+ {
   "id": 2278,
   "sessao": 210,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 37 de 2025",
@@ -8339,27 +8547,6 @@
   }
  },
  {
-  "id": 2281,
-  "sessao": 210,
-  "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Exe nº 37 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 2282,
   "sessao": 210,
   "titulo": "Projeto de Lei do Executivo nº 37 de 2025",
@@ -8402,9 +8589,9 @@
   }
  },
  {
-  "id": 2285,
+  "id": 2284,
   "sessao": 210,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 38 de 2025",
+  "titulo": "Parecer Justiça e Redação - PL - Exe nº 38 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -8675,24 +8862,24 @@
   }
  },
  {
-  "id": 2299,
+  "id": 2298,
   "sessao": 211,
-  "titulo": "Projeto de Resolução nº 7 de 2025",
+  "titulo": "Emenda verbal - Plenário nº 13 de 2025",
   "resultado": "Aprovado",
   "votos": {
-   "7": "Sim",
-   "21": "Sim",
-   "18": "Sim",
-   "4": "Sim",
-   "8": "Sim",
+   "20": "Sim",
    "2": "Sim",
-   "22": "Sim",
-   "19": "Sim",
+   "4": "Sim",
    "16": "Sim",
-   "20": "Não",
-   "10": "Não",
+   "7": "Sim",
+   "10": "Sim",
+   "21": "Sim",
+   "8": "Sim",
+   "22": "Sim",
+   "18": "Sim",
    "17": "Sim",
-   "9": "Não"
+   "9": "Sim",
+   "19": "Sim"
   }
  },
  {
@@ -8882,26 +9069,6 @@
    "20": "Sim",
    "16": "Sim",
    "21": "Sim"
-  }
- },
- {
-  "id": 2313,
-  "sessao": 213,
-  "titulo": "Emenda verbal - Plenário nº 14 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "4": "Sim",
-   "22": "Sim",
-   "10": "Sim",
-   "21": "Sim",
-   "2": "Sim",
-   "17": "Sim",
-   "19": "Sim",
-   "9": "Sim",
-   "8": "Sim",
-   "20": "Sim",
-   "7": "Sim",
-   "18": "Sim"
   }
  },
  {
@@ -9117,27 +9284,6 @@
   "id": 2327,
   "sessao": 214,
   "titulo": "Parecer Justiça e Redação - PL - Leg nº 8 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2328,
-  "sessao": 214,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Leg nº 8 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -9786,6 +9932,27 @@
   }
  },
  {
+  "id": 2360,
+  "sessao": 215,
+  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 50 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 2361,
   "sessao": 215,
   "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Exe nº 50 de 2025",
@@ -10014,27 +10181,6 @@
    "22": "Sim",
    "16": "Sim",
    "4": "Sim"
-  }
- },
- {
-  "id": 2373,
-  "sessao": 216,
-  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 29 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "17": "Sim",
-   "7": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "21": "Sim",
-   "20": "Sim",
-   "8": "Sim",
-   "18": "Sim",
-   "19": "Sim",
-   "22": "Sim",
-   "4": "Sim",
-   "10": "Sim",
-   "16": "Sim"
   }
  },
  {
@@ -10479,24 +10625,24 @@
   }
  },
  {
-  "id": 2398,
+  "id": 2397,
   "sessao": 217,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 46 de 2025",
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 31 de 2025",
   "resultado": "Aprovado",
   "votos": {
-   "20": "Sim",
    "7": "Sim",
+   "2": "Sim",
+   "22": "Sim",
+   "21": "Sim",
+   "9": "Sim",
+   "20": "Sim",
+   "17": "Sim",
+   "18": "Sim",
    "8": "Sim",
    "19": "Sim",
-   "17": "Sim",
+   "4": "Sim",
    "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
+   "16": "Sim"
   }
  },
  {
@@ -11067,27 +11213,6 @@
   }
  },
  {
-  "id": 2427,
-  "sessao": 218,
-  "titulo": "Requerimento de Regime de Urgência nº 62 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "18": "Sim",
-   "4": "Sim",
-   "10": "Sim",
-   "8": "Sim",
-   "20": "Sim",
-   "2": "Sim",
-   "7": "Sim",
-   "17": "Sim",
-   "21": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "19": "Sim",
-   "16": "Sim"
-  }
- },
- {
   "id": 2430,
   "sessao": 219,
   "titulo": "Dispensa de Leitura (atas ord/extraord/vot/bloco) nº 16 de 2025",
@@ -11172,6 +11297,27 @@
   }
  },
  {
+  "id": 2435,
+  "sessao": 219,
+  "titulo": "Parecer Justiça e Redação - PL - Exe nº 57 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 2436,
   "sessao": 219,
   "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 57 de 2025",
@@ -11214,30 +11360,30 @@
   }
  },
  {
-  "id": 2440,
+  "id": 2439,
   "sessao": 219,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 58 de 2025",
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 37 de 2025",
   "resultado": "Aprovado",
   "votos": {
-   "20": "Sim",
-   "7": "Sim",
    "8": "Sim",
+   "4": "Sim",
+   "7": "Sim",
+   "10": "Sim",
+   "16": "Sim",
+   "22": "Sim",
+   "18": "Sim",
+   "9": "Sim",
    "19": "Sim",
    "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
+   "20": "Sim",
    "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
+   "21": "Sim"
   }
  },
  {
-  "id": 2441,
+  "id": 2440,
   "sessao": 219,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 58 de 2025",
+  "titulo": "Parecer Justiça e Redação - PL - Exe nº 58 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -11613,26 +11759,6 @@
   }
  },
  {
-  "id": 2462,
-  "sessao": 220,
-  "titulo": "Projeto de Lei do Executivo nº 65 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "4": "Sim",
-   "2": "Sim",
-   "19": "Sim",
-   "20": "Sim",
-   "21": "Sim",
-   "16": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "17": "Sim",
-   "8": "Sim",
-   "9": "Sim",
-   "22": "Sim"
-  }
- },
- {
   "id": 2463,
   "sessao": 221,
   "titulo": "Dispensa da leitura das correspondências nº 22 de 2025",
@@ -11717,27 +11843,6 @@
   }
  },
  {
-  "id": 2468,
-  "sessao": 221,
-  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 17 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "9": "Sim",
-   "20": "Sim",
-   "8": "Sim",
-   "7": "Sim",
-   "22": "Sim",
-   "17": "Sim",
-   "19": "Sim",
-   "4": "Sim",
-   "10": "Sim",
-   "2": "Sim",
-   "21": "Sim",
-   "18": "Sim",
-   "16": "Sim"
-  }
- },
- {
   "id": 2469,
   "sessao": 221,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 61 de 2025",
@@ -11777,27 +11882,6 @@
    "16": "Sim",
    "21": "Sim",
    "4": "Sim"
-  }
- },
- {
-  "id": 2472,
-  "sessao": 221,
-  "titulo": "Projeto de Lei do Executivo nº 61 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "4": "Sim",
-   "7": "Sim",
-   "20": "Sim",
-   "17": "Sim",
-   "21": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "8": "Sim",
-   "2": "Sim",
-   "18": "Sim",
-   "16": "Sim",
-   "10": "Sim",
-   "19": "Sim"
   }
  },
  {
@@ -12410,30 +12494,30 @@
   }
  },
  {
-  "id": 2503,
-  "sessao": 224,
-  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 20 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "22": "Sim",
-   "18": "Sim",
-   "20": "Sim",
-   "19": "Sim",
-   "2": "Sim",
-   "17": "Sim",
-   "7": "Sim",
-   "4": "Sim",
-   "9": "Sim",
-   "21": "Sim",
-   "10": "Sim",
-   "8": "Sim",
-   "16": "Sim"
-  }
- },
- {
   "id": 2504,
   "sessao": 224,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 67 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
+  "id": 2505,
+  "sessao": 224,
+  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 67 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -12470,6 +12554,27 @@
    "7": "Sim",
    "9": "Sim",
    "17": "Sim"
+  }
+ },
+ {
+  "id": 2507,
+  "sessao": 224,
+  "titulo": "Projeto de Lei do Executivo nº 67 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "16": "Sim",
+   "4": "Sim",
+   "20": "Sim",
+   "2": "Sim",
+   "21": "Sim",
+   "19": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "8": "Sim",
+   "9": "Sim",
+   "7": "Sim",
+   "17": "Sim",
+   "22": "Sim"
   }
  },
  {
@@ -12977,9 +13082,9 @@
   }
  },
  {
-  "id": 2534,
+  "id": 2535,
   "sessao": 225,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 68 de 2025",
+  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 68 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -13001,27 +13106,6 @@
   "id": 2536,
   "sessao": 225,
   "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Exe nº 68 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2537,
-  "sessao": 225,
-  "titulo": "Parecer Educação Cultura e Esporte - PL - Exe nº 68 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -13085,27 +13169,6 @@
   "id": 2540,
   "sessao": 225,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 69 de 2025",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2541,
-  "sessao": 225,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 69 de 2025",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -13586,6 +13649,27 @@
   }
  },
  {
+  "id": 2568,
+  "sessao": 226,
+  "titulo": "Requerimento nº 166 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 2569,
   "sessao": 226,
   "titulo": "Requerimento nº 167 de 2025",
@@ -13814,6 +13898,25 @@
    "16": "Sim",
    "21": "Sim",
    "4": "Sim"
+  }
+ },
+ {
+  "id": 2580,
+  "sessao": 227,
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 43 de 2025",
+  "resultado": "Aprovado",
+  "votos": {
+   "7": "Sim",
+   "17": "Sim",
+   "21": "Sim",
+   "20": "Sim",
+   "18": "Sim",
+   "9": "Sim",
+   "8": "Sim",
+   "2": "Sim",
+   "10": "Sim",
+   "16": "Sim",
+   "22": "Sim"
   }
  },
  {
@@ -14159,51 +14262,9 @@
   }
  },
  {
-  "id": 2599,
-  "sessao": 228,
-  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 1 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "10": "Sim",
-   "19": "Sim",
-   "18": "Sim",
-   "16": "Sim",
-   "22": "Sim",
-   "8": "Sim",
-   "9": "Sim",
-   "2": "Sim",
-   "17": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 2601,
   "sessao": 228,
   "titulo": "Requerimento de Regime de Urgência nº 1 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2602,
-  "sessao": 228,
-  "titulo": "Requerimento de Regime de Urgência nº 2 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -14404,9 +14465,9 @@
   }
  },
  {
-  "id": 2614,
+  "id": 2613,
   "sessao": 229,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Leg nº 1 de 2026",
+  "titulo": "Parecer Justiça e Redação - PL - Leg nº 1 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -14467,26 +14528,6 @@
   "id": 2617,
   "sessao": 229,
   "titulo": "Requerimento nº 1 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2618,
-  "sessao": 229,
-  "titulo": "Requerimento nº 2 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -14708,6 +14749,27 @@
   }
  },
  {
+  "id": 2629,
+  "sessao": 230,
+  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 2 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "4": "Sim",
+   "18": "Sim",
+   "22": "Sim",
+   "9": "Sim",
+   "20": "Sim",
+   "16": "Sim",
+   "17": "Sim",
+   "8": "Sim",
+   "10": "Sim",
+   "21": "Sim",
+   "7": "Sim",
+   "19": "Sim",
+   "2": "Sim"
+  }
+ },
+ {
   "id": 2630,
   "sessao": 230,
   "titulo": "Parecer Justiça e Redação - Emenda Lei Orgâ  - Exe nº 2 de 2025",
@@ -14810,27 +14872,6 @@
    "19": "Sim",
    "22": "Sim",
    "8": "Sim"
-  }
- },
- {
-  "id": 2637,
-  "sessao": 230,
-  "titulo": "Requerimento de Regime de Urgência nº 3 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "2": "Sim",
-   "4": "Sim",
-   "20": "Sim",
-   "10": "Sim",
-   "9": "Sim",
-   "8": "Sim",
-   "7": "Sim",
-   "18": "Sim",
-   "17": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "19": "Sim",
-   "21": "Sim"
   }
  },
  {
@@ -15020,27 +15061,6 @@
    "9": "Não",
    "22": "Não",
    "16": "Não"
-  }
- },
- {
-  "id": 2652,
-  "sessao": 232,
-  "titulo": "Projeto de Lei Complementar - Exe nº 1 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "8": "Sim",
-   "2": "Sim",
-   "21": "Sim",
-   "7": "Sim",
-   "10": "Sim",
-   "20": "Sim",
-   "17": "Sim",
-   "4": "Sim",
-   "16": "Sim",
-   "22": "Sim",
-   "19": "Sim",
-   "9": "Sim",
-   "18": "Sim"
   }
  },
  {
@@ -15236,27 +15256,6 @@
   "id": 2670,
   "sessao": 234,
   "titulo": "Requerimento de Regime de Urgência nº 9 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2671,
-  "sessao": 234,
-  "titulo": "Requerimento de Regime de Urgência nº 10 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -15482,27 +15481,6 @@
    "20": "Sim",
    "19": "Sim",
    "17": "Sim"
-  }
- },
- {
-  "id": 2685,
-  "sessao": 235,
-  "titulo": "Requerimento de Regime de Urgência nº 7 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Não",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
   }
  },
  {
@@ -15733,26 +15711,6 @@
    "10": "Sim",
    "16": "Sim",
    "9": "Sim"
-  }
- },
- {
-  "id": 2699,
-  "sessao": 236,
-  "titulo": "Projeto de Emenda Constitucional - Leg nº 1 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "21": "Sim",
-   "20": "Sim",
-   "4": "Sim",
-   "16": "Sim",
-   "7": "Sim",
-   "22": "Sim",
-   "8": "Sim",
-   "18": "Sim",
-   "19": "Sim",
-   "10": "Sim",
-   "9": "Sim",
-   "17": "Sim"
   }
  },
  {
@@ -16556,6 +16514,26 @@
   }
  },
  {
+  "id": 2744,
+  "sessao": 237,
+  "titulo": "Ordem do dia - dispensa de leitura/votação em bloc nº 7 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "7": "Sim",
+   "21": "Sim",
+   "22": "Sim",
+   "20": "Sim",
+   "2": "Sim",
+   "18": "Sim",
+   "16": "Sim",
+   "4": "Sim",
+   "17": "Sim",
+   "9": "Sim",
+   "8": "Sim",
+   "10": "Sim"
+  }
+ },
+ {
   "id": 2745,
   "sessao": 237,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 7 de 2026",
@@ -17343,6 +17321,27 @@
   }
  },
  {
+  "id": 2793,
+  "sessao": 238,
+  "titulo": "Parecer Justiça e Redação - PL - Exe nº 16 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 2794,
   "sessao": 238,
   "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 16 de 2026",
@@ -18057,6 +18056,27 @@
   }
  },
  {
+  "id": 2830,
+  "sessao": 239,
+  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 19 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 2831,
   "sessao": 239,
   "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Exe nº 19 de 2026",
@@ -18075,6 +18095,27 @@
    "16": "Sim",
    "21": "Sim",
    "4": "Sim"
+  }
+ },
+ {
+  "id": 2832,
+  "sessao": 239,
+  "titulo": "Projeto de Lei do Executivo nº 19 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "4": "Sim",
+   "20": "Sim",
+   "21": "Sim",
+   "17": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "19": "Sim",
+   "10": "Sim",
+   "22": "Sim",
+   "7": "Sim",
+   "18": "Sim",
+   "16": "Sim",
+   "8": "Sim"
   }
  },
  {
@@ -18249,27 +18290,6 @@
   "id": 2844,
   "sessao": 240,
   "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 22 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 2845,
-  "sessao": 240,
-  "titulo": "Parecer Educação Cultura e Esporte - PL - Exe nº 22 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -18976,27 +18996,6 @@
   }
  },
  {
-  "id": 2885,
-  "sessao": 242,
-  "titulo": "Requerimento nº 33 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 2886,
   "sessao": 242,
   "titulo": "Requerimento nº 34 de 2026",
@@ -19228,27 +19227,6 @@
   }
  },
  {
-  "id": 2899,
-  "sessao": 243,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PDec - Leg nº 1 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 2900,
   "sessao": 243,
   "titulo": "Projeto de Decreto Legislativo nº 1 de 2026",
@@ -19312,24 +19290,24 @@
   }
  },
  {
-  "id": 2903,
+  "id": 2904,
   "sessao": 243,
-  "titulo": "Dispensa de Parecer - Comissão Permanente/Temp nº 5 de 2026",
+  "titulo": "Requerimento verbal - Plenário nº 15 de 2026",
   "resultado": "Aprovado",
   "votos": {
-   "21": "Sim",
-   "2": "Sim",
-   "10": "Sim",
-   "4": "Sim",
    "9": "Sim",
-   "17": "Sim",
-   "19": "Sim",
+   "10": "Sim",
+   "2": "Sim",
+   "4": "Sim",
    "7": "Sim",
+   "21": "Sim",
+   "19": "Sim",
+   "20": "Sim",
+   "17": "Sim",
+   "8": "Sim",
    "16": "Sim",
    "18": "Sim",
-   "22": "Sim",
-   "8": "Sim",
-   "20": "Sim"
+   "22": "Sim"
   }
  },
  {
@@ -19984,27 +19962,6 @@
   }
  },
  {
-  "id": 2941,
-  "sessao": 245,
-  "titulo": "Parecer Justiça e Redação - PL - Exe nº 26 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 2943,
   "sessao": 245,
   "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Exe nº 26 de 2026",
@@ -20635,9 +20592,9 @@
   }
  },
  {
-  "id": 2978,
+  "id": 2977,
   "sessao": 246,
-  "titulo": "Parecer Fin. Orç. Con. Plan - PL - Exe nº 33 de 2026",
+  "titulo": "Parecer Justiça e Redação - PL - Exe nº 33 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -21740,24 +21697,24 @@
   }
  },
  {
-  "id": 3044,
+  "id": 3046,
   "sessao": 248,
-  "titulo": "Requerimento nº 57 de 2026",
+  "titulo": "Requerimento verbal - Plenário nº 19 de 2026",
   "resultado": "Aprovado",
   "votos": {
-   "20": "Sim",
    "2": "Sim",
-   "19": "Sim",
    "4": "Sim",
-   "18": "Sim",
-   "21": "Sim",
-   "10": "Sim",
    "9": "Sim",
-   "16": "Sim",
+   "20": "Sim",
+   "18": "Sim",
    "8": "Sim",
-   "7": "Sim",
    "17": "Sim",
-   "22": "Sim"
+   "19": "Sim",
+   "22": "Sim",
+   "10": "Sim",
+   "16": "Sim",
+   "7": "Sim",
+   "21": "Sim"
   }
  },
  {
@@ -21845,27 +21802,6 @@
   }
  },
  {
-  "id": 3053,
-  "sessao": 249,
-  "titulo": "Requerimento nº 59 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 3054,
   "sessao": 249,
   "titulo": "Requerimento nº 60 de 2026",
@@ -21890,6 +21826,27 @@
   "id": 3055,
   "sessao": 249,
   "titulo": "Requerimento nº 61 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
+  "id": 3056,
+  "sessao": 249,
+  "titulo": "Requerimento nº 62 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -21953,27 +21910,6 @@
   "id": 3059,
   "sessao": 249,
   "titulo": "Requerimento nº 65 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 3060,
-  "sessao": 249,
-  "titulo": "Requerimento nº 66 de 2026",
   "resultado": "Aprovado",
   "votos": {
    "20": "Sim",
@@ -23021,27 +22957,6 @@
   }
  },
  {
-  "id": 3117,
-  "sessao": 252,
-  "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Leg nº 8 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "20": "Sim",
-   "7": "Sim",
-   "8": "Sim",
-   "19": "Sim",
-   "17": "Sim",
-   "10": "Sim",
-   "18": "Sim",
-   "2": "Sim",
-   "9": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
   "id": 3120,
   "sessao": 252,
   "titulo": "Parecer Justiça e Redação - PL - Leg nº 9 de 2026",
@@ -23609,6 +23524,27 @@
   }
  },
  {
+  "id": 3148,
+  "sessao": 253,
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 41 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "19": "Sim",
+   "8": "Sim",
+   "2": "Sim",
+   "20": "Sim",
+   "18": "Sim",
+   "4": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "21": "Sim",
+   "22": "Sim",
+   "7": "Sim",
+   "9": "Sim",
+   "16": "Sim"
+  }
+ },
+ {
   "id": 3149,
   "sessao": 253,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 50 de 2026",
@@ -23647,27 +23583,6 @@
    "22": "Sim",
    "16": "Sim",
    "21": "Sim",
-   "4": "Sim"
-  }
- },
- {
-  "id": 3151,
-  "sessao": 253,
-  "titulo": "Projeto de Lei do Executivo nº 50 de 2026",
-  "resultado": "Aprovado",
-  "votos": {
-   "9": "Sim",
-   "7": "Sim",
-   "18": "Sim",
-   "19": "Sim",
-   "22": "Sim",
-   "16": "Sim",
-   "2": "Sim",
-   "20": "Sim",
-   "21": "Sim",
-   "17": "Sim",
-   "8": "Sim",
-   "10": "Sim",
    "4": "Sim"
   }
  },
@@ -24302,6 +24217,27 @@
   }
  },
  {
+  "id": 3185,
+  "sessao": 254,
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 46 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "20": "Sim",
+   "7": "Sim",
+   "21": "Sim",
+   "8": "Sim",
+   "9": "Sim",
+   "17": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "19": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 3186,
   "sessao": 254,
   "titulo": "Parecer Justiça e Redação - PL - Exe nº 52 de 2026",
@@ -24344,6 +24280,27 @@
   }
  },
  {
+  "id": 3188,
+  "sessao": 254,
+  "titulo": "Parecer Saúde Assis. Social e Meio Amb - PL - Exe nº 52 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "7": "Sim",
+   "8": "Sim",
+   "19": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "18": "Sim",
+   "2": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "16": "Sim",
+   "21": "Sim",
+   "4": "Sim"
+  }
+ },
+ {
   "id": 3189,
   "sessao": 254,
   "titulo": "Projeto de Lei do Executivo nº 52 de 2026",
@@ -24362,6 +24319,27 @@
    "9": "Sim",
    "22": "Sim",
    "21": "Sim"
+  }
+ },
+ {
+  "id": 3190,
+  "sessao": 254,
+  "titulo": "Dispensa da leitura de pareceres/vot em bloco nº 47 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "4": "Sim",
+   "7": "Sim",
+   "9": "Sim",
+   "18": "Sim",
+   "10": "Sim",
+   "2": "Sim",
+   "22": "Sim",
+   "19": "Sim",
+   "21": "Sim",
+   "17": "Sim",
+   "16": "Sim",
+   "20": "Sim",
+   "8": "Sim"
   }
  },
  {
@@ -26381,6 +26359,27 @@
   }
  },
  {
+  "id": 3301,
+  "sessao": 259,
+  "titulo": "Requerimento de Regime de Urgência nº 237 de 2026",
+  "resultado": "Rejeitado",
+  "votos": {
+   "10": "Não",
+   "8": "Não",
+   "2": "Não",
+   "16": "Não",
+   "4": "Não",
+   "9": "Não",
+   "18": "Não",
+   "20": "Não",
+   "19": "Não",
+   "21": "Não",
+   "17": "Não",
+   "22": "Não",
+   "7": "Não"
+  }
+ },
+ {
   "id": 3302,
   "sessao": 259,
   "titulo": "Requerimento verbal - Plenário nº 32 de 2026",
@@ -26885,6 +26884,27 @@
   }
  },
  {
+  "id": 3328,
+  "sessao": 260,
+  "titulo": "Projeto de Lei do Legislativo nº 20 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "8": "Sim",
+   "20": "Sim",
+   "2": "Sim",
+   "16": "Sim",
+   "4": "Sim",
+   "7": "Sim",
+   "9": "Sim",
+   "18": "Sim",
+   "19": "Sim",
+   "10": "Sim",
+   "17": "Sim",
+   "22": "Sim",
+   "21": "Sim"
+  }
+ },
+ {
   "id": 3329,
   "sessao": 260,
   "titulo": "Requerimento de Regime de Urgência nº 65 de 2026",
@@ -27113,6 +27133,106 @@
    "16": "Sim",
    "4": "Sim",
    "7": "Sim"
+  }
+ },
+ {
+  "id": 3340,
+  "sessao": 261,
+  "titulo": "Projeto de Lei do Executivo nº 64 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "8": "Sim",
+   "7": "Sim",
+   "20": "Sim",
+   "4": "Sim",
+   "18": "Sim",
+   "9": "Sim",
+   "19": "Sim",
+   "21": "Sim",
+   "22": "Sim",
+   "17": "Sim",
+   "10": "Sim",
+   "16": "Sim"
+  }
+ },
+ {
+  "id": 3342,
+  "sessao": 261,
+  "titulo": "Requerimento verbal - Plenário nº 36 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "21": "Sim",
+   "20": "Sim",
+   "7": "Sim",
+   "10": "Sim",
+   "9": "Sim",
+   "4": "Sim",
+   "16": "Não",
+   "18": "Sim",
+   "17": "Sim",
+   "22": "Sim",
+   "8": "Sim",
+   "19": "Não"
+  }
+ },
+ {
+  "id": 3343,
+  "sessao": 261,
+  "titulo": "Emenda verbal - Plenário nº 15 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "21": "Sim",
+   "20": "Sim",
+   "8": "Sim",
+   "4": "Sim",
+   "22": "Sim",
+   "7": "Sim",
+   "9": "Sim",
+   "10": "Sim",
+   "17": "Sim",
+   "19": "Sim",
+   "18": "Sim",
+   "16": "Sim"
+  }
+ },
+ {
+  "id": 3344,
+  "sessao": 261,
+  "titulo": "Emenda verbal - Plenário nº 16 de 2026",
+  "resultado": "Rejeitado",
+  "votos": {
+   "20": "Não",
+   "21": "Não",
+   "18": "Sim",
+   "4": "Não",
+   "9": "Sim",
+   "17": "Não",
+   "7": "Sim",
+   "10": "Não",
+   "19": "Não",
+   "22": "Sim",
+   "16": "Sim",
+   "8": "Sim"
+  }
+ },
+ {
+  "id": 3345,
+  "sessao": 261,
+  "titulo": "Substitutivo - Executivo nº 65 de 2026",
+  "resultado": "Aprovado",
+  "votos": {
+   "20": "Sim",
+   "10": "Sim",
+   "4": "Sim",
+   "9": "Sim",
+   "22": "Sim",
+   "18": "Sim",
+   "8": "Sim",
+   "17": "Sim",
+   "21": "Sim",
+   "7": "Sim",
+   "19": "Sim",
+   "16": "Abstenção"
   }
  }
 ]

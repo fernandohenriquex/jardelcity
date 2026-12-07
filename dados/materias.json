@@ -655,6 +655,15 @@
   "autores": []
  },
  {
+  "id": 5362,
+  "tipo": "Projeto de Lei do Executivo",
+  "numero": 67,
+  "ano": 2026,
+  "ementa": "DISPÕE SOBRE ABERTURA DE CRÉDITO ESPECIAL NA LEI ORÇAMENTÁRIA Nº. 5170, DE 25 DE NOVEMBRO DE 2025, QUE ESPECIFICA",
+  "data": "2026-11-27",
+  "autores": []
+ },
+ {
   "id": 4521,
   "tipo": "Projeto de Lei do Legislativo",
   "numero": 1,
@@ -4111,6 +4120,39 @@
   ]
  },
  {
+  "id": 5366,
+  "tipo": "Emenda verbal - Plenário",
+  "numero": 15,
+  "ano": 2026,
+  "ementa": "Emenda aditiva aos incisos III e IV do § 3º do artigo 2º do PL 65/2026-Substitutivo, com requerimento de dispensa de parecer das comissões permanentes nos termos do RI, para:\nAcrescentar no inciso III folgas abonadas e folga aniversário;\nAcrescentar no inciso IV  as folgas eleitorais.",
+  "data": "2026-12-02",
+  "autores": [
+   20,
+   7,
+   8,
+   19,
+   17,
+   10,
+   18,
+   9,
+   22,
+   16,
+   21,
+   4
+  ]
+ },
+ {
+  "id": 5367,
+  "tipo": "Emenda verbal - Plenário",
+  "numero": 16,
+  "ano": 2026,
+  "ementa": "Emenda verbal aditiva ao PL 65/2026-Substitutivo, com requerimento de dispensa de parecer das comissões permanentes nos termos do RI.\nFica acrescido o inciso XVI ao § 3.º, constante do art. 2º do PL  65/2026-Substitutivo, com a seguinte redação:\n§ 3.º (...)\n(...)\nXVI – comparecimento a consultas, exames ou procedimentos de saúde, de natureza médica ou odontológica, mediante apresentação de atestado ou declaração de comparecimento emitido por profissional habilitado, contendo a identificação do atendimento e do período ou horário, inclusive para acompanhamentos de pessoas da família nos termos da legislação vigente.",
+  "data": "2026-12-02",
+  "autores": [
+   16
+  ]
+ },
+ {
   "id": 4517,
   "tipo": "Requerimento de Regime de Urgência",
   "numero": 1,
@@ -4651,6 +4693,15 @@
   "autores": []
  },
  {
+  "id": 5363,
+  "tipo": "Requerimento de Regime de Urgência",
+  "numero": 67,
+  "ano": 2026,
+  "ementa": "Ofício nº 253-2026-Exe - urgência e sessão extraordinária - PL 67/2026-Exe.",
+  "data": "2026-11-27",
+  "autores": []
+ },
+ {
   "id": 5303,
   "tipo": "Requerimento de Regime de Urgência",
   "numero": 236,
@@ -4709,7 +4760,7 @@
   "tipo": "Requerimento de Regime de Urgência",
   "numero": 1021,
   "ano": 2026,
-  "ementa": "Ofício nº 251-2026-Exe - urgência e sessão extraordinária - PL 65-26-Exe -SUBSTITUTIVO.",
+  "ementa": "Ofício nº 251-2026-Exe - urgência e sessão extraordinária - PL 065-26-Exe -SUBSTITUTIVO.",
   "data": "2026-11-25",
   "autores": []
  },
@@ -8093,6 +8144,17 @@
   "data": "2026-11-23",
   "autores": [
    20
+  ]
+ },
+ {
+  "id": 5365,
+  "tipo": "Requerimento verbal - Plenário",
+  "numero": 36,
+  "ano": 2026,
+  "ementa": "Requerimento verbal para dispensa de parecer de todas as comissões permanentes em relação ao PL nº 65-2026- Substitutivo.",
+  "data": "2026-12-02",
+  "autores": [
+   7
   ]
  },
  {

@@ -493,10 +493,6 @@
  },
  {
   "sessao": 188,
-  "parlamentar": 18
- },
- {
-  "sessao": 188,
   "parlamentar": 19
  },
  {
@@ -1153,10 +1149,6 @@
  },
  {
   "sessao": 201,
-  "parlamentar": 18
- },
- {
-  "sessao": 201,
   "parlamentar": 19
  },
  {
@@ -1357,10 +1349,6 @@
  },
  {
   "sessao": 205,
-  "parlamentar": 18
- },
- {
-  "sessao": 205,
   "parlamentar": 19
  },
  {
@@ -1873,10 +1861,6 @@
  },
  {
   "sessao": 215,
-  "parlamentar": 18
- },
- {
-  "sessao": 215,
   "parlamentar": 19
  },
  {
@@ -2029,6 +2013,10 @@
  },
  {
   "sessao": 218,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 218,
   "parlamentar": 19
  },
  {
@@ -2077,6 +2065,10 @@
  },
  {
   "sessao": 219,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 219,
   "parlamentar": 19
  },
  {
@@ -2161,6 +2153,10 @@
  },
  {
   "sessao": 221,
+  "parlamentar": 10
+ },
+ {
+  "sessao": 221,
   "parlamentar": 16
  },
  {
@@ -2677,6 +2673,10 @@
  },
  {
   "sessao": 232,
+  "parlamentar": 8
+ },
+ {
+  "sessao": 232,
   "parlamentar": 9
  },
  {
@@ -2929,10 +2929,6 @@
  },
  {
   "sessao": 237,
-  "parlamentar": 18
- },
- {
-  "sessao": 237,
   "parlamentar": 20
  },
  {
@@ -3513,6 +3509,10 @@
  },
  {
   "sessao": 250,
+  "parlamentar": 8
+ },
+ {
+  "sessao": 250,
   "parlamentar": 9
  },
  {
@@ -3921,6 +3921,10 @@
  },
  {
   "sessao": 259,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 259,
   "parlamentar": 19
  },
  {
@@ -3949,7 +3953,19 @@
  },
  {
   "sessao": 260,
+  "parlamentar": 10
+ },
+ {
+  "sessao": 260,
   "parlamentar": 16
+ },
+ {
+  "sessao": 260,
+  "parlamentar": 17
+ },
+ {
+  "sessao": 260,
+  "parlamentar": 18
  },
  {
   "sessao": 260,
@@ -3965,6 +3981,38 @@
  },
  {
   "sessao": 260,
+  "parlamentar": 22
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 4
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 9
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 16
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 19
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 20
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 21
+ },
+ {
+  "sessao": 261,
   "parlamentar": 22
  }
 ]
