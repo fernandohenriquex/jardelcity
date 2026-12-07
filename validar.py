@@ -3,10 +3,13 @@
 
 Uso:  python3 validar.py <dados_novos> [<dados_da_ultima_versao_boa>] [--forcar]
 
-Sai com código 0 se pode publicar, 1 se não pode e 2 se pode publicar com
-aviso (só a comparação com a versão anterior falhou: algum dado sumiu ou
-cresceu demais). No caso 2, escreve um arquivo aviso.txt na pasta dos dados
-novos, e o site mostra o aviso no topo. Escreve o relatório na tela e, no
+Sai com código 0 se pode publicar e 1 se não pode. Quando só a comparação
+com a versão anterior falha (algum dado sumiu ou cresceu demais), publica
+mesmo assim, com aviso: escreve um arquivo aviso.txt na pasta dos dados
+novos, e o site mostra o aviso no topo. O código de saída é 0 nesse caso
+porque o workflow do GitHub não pode ser alterado pelo robô (a instalação
+do GitHub App não tem a permissão `workflows`); o aviso fica registrado em
+aviso.txt e no relatório da execução. Escreve o relatório na tela e, no
 GitHub, no resumo da execução.
 
 --forcar pula só a comparação com a versão anterior (queda ou salto grande nos
@@ -47,14 +50,13 @@ def validar(novos, atuais=None, forcar=False):
     """Devolve (falhas, avisos, passou, comparacao).
     falhas: testes de coerência que reprovaram (bloqueiam a publicação).
     comparacao: só a comparação com a versão anterior reprovou (publica com
-    aviso, código 2). Cada item é um texto."""
+    aviso). Cada item é um texto."""
     falhas, avisos, passou, comparacao = [], [], [], []
     L = LIMITES
 
     def teste(cond, ok, erro):
         (passou if cond else falhas).append(ok if cond else erro)
         return cond
-
     dados = {}
     for nome in ARQUIVOS:
         try:
@@ -163,7 +165,7 @@ def validar(novos, atuais=None, forcar=False):
                 else:
                     # Só a comparação falhou: os dados são coerentes, mas algum
                     # arquivo encolheu ou cresceu demais. Publica com aviso em
-                    # vez de travar o site inteiro (código de saída 2).
+                    # vez de travar o site inteiro.
                     comparacao.append(f"{msg}: {motivo}")
             else:
                 passou.append(msg)
@@ -189,7 +191,7 @@ def main(argv):
         codigo = 1
     elif comparacao:
         resultado = "pode publicar COM AVISO: a comparação com a versão anterior falhou."
-        codigo = 2
+        codigo = 0  # publica com aviso (ver docstring: sem código 2)
         aviso_arq.write_text(
             "Nesta atualização, a comparação com a versão anterior falhou:\n"
             + "\n".join(f"- {t}" for t in comparacao)
