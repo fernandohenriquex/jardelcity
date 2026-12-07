@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+
 """Baixa os dados da Câmara pela API do SAPL e salva em dados/*.json.
 
 Uso:
@@ -10,6 +11,8 @@ Só usa a biblioteca padrão do Python. Precisa de internet.
 Os blocos marcados [A CONFIRMAR] usam nomes de campo que ainda não foram vistos
 numa resposta real da API. Rode --explorar e confira antes de confiar neles.
 """
+
+import datetime
 import json
 import os
 import pathlib
@@ -143,7 +146,7 @@ def tentar(chave, **filtros):
     try:
         return baixar(chave, **filtros)
     except Exception as ex:  # noqa: BLE001
-        print(f"   AVISO: não consegui baixar '{chave}' ({EP[chave]}): {ex}")
+        print(f"   AVISO: não consegui baixar {chave} ({EP[chave]}): {ex}")
         return None
 
 
@@ -203,6 +206,8 @@ def coletar():
         data = r.get("data_apresentacao") or ""
         if data < DESDE:
             continue
+        if data > (datetime.date.today() + datetime.timedelta(days=1)).isoformat():
+            continue  # matéria com data no futuro: só entra quando a data chegar
         titulo = r["__str__"]
         tipo = titulo.split(" nº ")[0].strip()
         ids = [autor_para_parl[a] for a in r.get("autores", []) if a in autor_para_parl]
