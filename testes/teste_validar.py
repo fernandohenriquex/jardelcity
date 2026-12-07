@@ -126,5 +126,31 @@ try:
     resultados.append(_ok)
 finally:
     shutil.rmtree(_tmp, ignore_errors=True)
+# O programa sai com 0 quando só a comparação falha (publica com aviso.txt)
+# e com 1 quando um teste de coerência falha (não publica).
+import subprocess
+def codigo_main(mudar):
+    _tmp = pathlib.Path(tempfile.mkdtemp())
+    try:
+        _velho, _novo = base(), base()
+        if mudar:
+            mudar(_novo)
+        gravar(_velho, _tmp / "atual")
+        gravar(_novo, _tmp / "novo")
+        r = subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve().parent.parent / "validar.py"),
+                            str(_tmp / "novo"), str(_tmp / "atual")], capture_output=True, text=True)
+        return r.returncode, (_tmp / "novo" / "aviso.txt").exists()
+    finally:
+        shutil.rmtree(_tmp, ignore_errors=True)
+
+_cod, _tem_aviso = codigo_main(cortar_materias)
+_ok = _cod == 0 and _tem_aviso
+print(f"{'ok ' if _ok else 'ERRO'}  main: só a comparação falhou -> sai 0 e deixa aviso.txt (código {_cod}, aviso={_tem_aviso})")
+resultados.append(_ok)
+_cod, _tem_aviso = codigo_main(esvaziar("presencas"))
+_ok = _cod == 1 and not _tem_aviso
+print(f"{'ok ' if _ok else 'ERRO'}  main: presença vazia -> sai 1 e não deixa aviso.txt (código {_cod})")
+resultados.append(_ok)
+
 print(f"\n{sum(resultados)} de {len(resultados)} testes como esperado")
 sys.exit(0 if all(resultados) else 1)
