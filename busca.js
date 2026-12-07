@@ -119,3 +119,40 @@ function icone(){var s=el('span','ic');s.innerHTML=ICO;return s}
   else txt=Math.round(min/1440)+' dias';
   s.textContent='Dados conferidos na Câmara há '+txt;
 })();
+
+// menu de seções: mostra só uma página por vez
+(function(){
+  var PAGS=['inicio','bairro','vereadores','propostas','votacoes','sessoes','sobre'];
+  var SECCAO={novidades:'inicio',evolucao:'inicio',buscaH:'bairro',repetidos:'bairro',vereadores:'vereadores',trabalho:'propostas',divisao:'votacoes',sessoes:'sessoes',fontes:'sobre',regra:'sobre',palavras:'sobre'};
+  function paginaDe(hash){
+    if(!hash)return 'inicio';
+    var h=hash.replace(/^#/,'');
+    if(PAGS.indexOf(h)>-1)return h;
+    if(/^v\d+$/.test(h))return 'vereadores';
+    return SECCAO[h]||'inicio'}
+  function mostrar(pg,rolar){
+    PAGS.forEach(function(p){
+      var d=document.getElementById('pg-'+p);if(d)d.hidden=(p!==pg)});
+    Array.prototype.forEach.call(document.querySelectorAll('.menu a'),function(a){
+      if(a.getAttribute('data-pg')===pg)a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current')});
+    try{history.replaceState(null,'','#'+pg)}catch(e){}
+    if(rolar){var m=document.querySelector('.menu');if(m)m.scrollIntoView()}}
+  Array.prototype.forEach.call(document.querySelectorAll('.menu a'),function(a){
+    a.addEventListener('click',function(ev){ev.preventDefault();mostrar(a.getAttribute('data-pg'),false);window.scrollTo(0,0)})});
+  // links internos para uma seção de outra página: troca a página e depois rola
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest?ev.target.closest('a[href^="#"]'):null;
+    if(!a||a.closest('.menu'))return;
+    var alvo=document.querySelector(a.getAttribute('href'));
+    if(!alvo)return;
+    var pg=paginaDe(a.getAttribute('href')),atual=document.querySelector('.pagina:not([hidden])');
+    if(atual&&atual.getAttribute('data-pagina')!==pg){ev.preventDefault();mostrar(pg,false);
+      setTimeout(function(){alvo.scrollIntoView({behavior:'smooth'})},50)}});
+  mostrar(paginaDe(location.hash),false);
+  // âncora direta para um vereador (#v123): abre a ficha dele
+  if(/^#v\d+$/.test(location.hash)){
+    var c=document.querySelector(location.hash);
+    if(c){var d=c.querySelector('details.mais');if(d)d.open=true;
+      setTimeout(function(){c.scrollIntoView({behavior:'smooth'})},80)}}
+})();
