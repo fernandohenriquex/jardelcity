@@ -225,3 +225,10 @@ footer p{margin:0 0 .6rem}
 .evo-n{font-size:.72rem;font-weight:700;color:var(--muted)}
 .evo-bar{display:block;width:100%;max-width:2.2rem;background:var(--blue);border-radius:6px 6px 0 0}
 .evo-l{font-size:.62rem;color:var(--muted);margin-top:.3rem;white-space:nowrap}
+
+/* menu de seções: só uma página visível por vez */
+.menu{position:sticky;top:0;z-index:20;display:flex;gap:.25rem;overflow-x:auto;background:var(--paper);padding:.5rem .2rem;border-bottom:2px solid var(--line);scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu a{flex:0 0 auto;padding:.55rem .85rem;border-radius:999px;font-family:var(--display);font-weight:800;font-size:.9rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+.menu a[aria-current="page"]{background:var(--ink);color:#fff}
+.pagina[hidden]{display:none}
