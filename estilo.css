@@ -50,6 +50,12 @@ h3{font-size:1.05rem;font-weight:800}
 .t-melhoria b{color:var(--blue)}.t-pergunta b{color:var(--orange)}.t-homenagem b{color:var(--pink)}.t-lei b{color:var(--green)}
 .atual{font-size:.8125rem;color:var(--muted);margin:.8rem 0 0;max-width:46rem}
 
+/* aviso de dados incompletos (publicação com aviso) */
+.aviso{border:2px solid #d97706;background:#fff8e1;border-radius:18px;padding:1rem 1.1rem;margin-top:.9rem}
+.aviso p{margin:0 0 .4rem}.aviso p:last-child{margin:0}
+.aviso ul{list-style:disc;padding-left:1.3rem;margin:0 0 .5rem}
+.aviso li{font-size:.9375rem}
+
 /* busca */
 .campo{position:relative;margin:.8rem 0 .7rem}
 .campo svg{position:absolute;left:1rem;top:50%;width:1.3rem;height:1.3rem;transform:translateY(-50%);color:var(--muted);pointer-events:none}
@@ -210,3 +216,12 @@ footer p{margin:0 0 .6rem}
 }
 @media (max-width:420px){.sessions li{grid-template-columns:1fr}.sessions .acts{grid-column:1}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* novidades, evolução por mês e compartilhar */
+.share-wa{display:inline-flex;align-items:center;min-height:2.8rem;font-family:var(--display);font-weight:800;color:#128c4a;text-decoration:none}
+.share-row{margin:.4rem .9rem .8rem}
+.evo{display:flex;align-items:flex-end;gap:.35rem;height:9rem;margin-top:1rem;border-bottom:2px solid var(--line)}
+.evo-m{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.evo-n{font-size:.72rem;font-weight:700;color:var(--muted)}
+.evo-bar{display:block;width:100%;max-width:2.2rem;background:var(--blue);border-radius:6px 6px 0 0}
+.evo-l{font-size:.62rem;color:var(--muted);margin-top:.3rem;white-space:nowrap}
