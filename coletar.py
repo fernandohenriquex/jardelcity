@@ -158,7 +158,12 @@ def coletar():
     # 1) parlamentares (campos vistos numa resposta real)
     print("Parlamentares...")
     brutos = baixar("parlamentar")
-    parl = {r["id"]: dict(id=r["id"], nome=r["nome_parlamentar"], ativo=bool(r.get("ativo")), partido=None) for r in brutos}
+    # foto oficial: a API devolve `fotografia` (URL pública no SAPL). Guardamos só a URL
+    # (nunca e-mail/telefone); sem URL válida, o site usa as iniciais do nome.
+    def _foto(r):
+        f = r.get("fotografia")
+        return f if isinstance(f, str) and f.startswith(("http://", "https://")) else None
+    parl = {r["id"]: dict(id=r["id"], nome=r["nome_parlamentar"], ativo=bool(r.get("ativo")), partido=None, foto=_foto(r)) for r in brutos}
     # partido [A CONFIRMAR]: a lista de parlamentares não traz o partido
     filiacoes, partidos = tentar("filiacao"), tentar("partido")
     if filiacoes and partidos:
