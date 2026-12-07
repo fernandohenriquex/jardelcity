@@ -127,6 +127,12 @@ def validar(novos, atuais=None, forcar=False):
             avisos.append(f"vereadores ativos sem nenhuma presença no período: {sem_pres}")
 
     # --- comparação com a última versão boa
+    # Nota (06/12/2026): 61 votações "sumiram" de um dia para o outro (1303 antes,
+    # 1309 agora), mas uma delas (nº 1832) foi conferida na API do SAPL e continua
+    # lá, com a ordem do dia ligada à sessão e os 13 votos. Ou seja, o sumiço foi
+    # na coleta (página da API ou ligação ordem/sessão), não uma exclusão da
+    # Câmara. Por isso a lista abaixo registra os ids que sumiram: na próxima
+    # vez dá para conferir na API se eles ainda existem.
     if atuais and pathlib.Path(atuais, "sessoes.json").exists():
         def chave(nome, r):
             return (r["sessao"], r["parlamentar"]) if nome == "presencas" else r["id"]
@@ -136,10 +142,14 @@ def validar(novos, atuais=None, forcar=False):
             except (ValueError, OSError):
                 continue
             novo = {chave(nome, r) for r in dados[nome]}
-            sumiram = len(antigo - novo)
+            sumidos = sorted(antigo - novo, key=str)
+            sumiram = len(sumidos)
             queda = sumiram / max(1, len(antigo))
             cresc = len(novo) > len(antigo) * (1 + L["crescimento_maximo"]) + 30
             msg = f"{nome}: {len(antigo)} antes, {len(novo)} agora, {sumiram} sumiram"
+            if sumiram:
+                exemplos = ", ".join(str(x) for x in sumidos[:20])
+                msg += f" (primeiros ids: {exemplos}{'...' if sumiram > 20 else ''})"
             if queda > L["queda_maxima"] or cresc:
                 motivo = "sumiu mais do que o permitido" if queda > L["queda_maxima"] else "cresceu mais do que o permitido em um dia"
                 if forcar:
