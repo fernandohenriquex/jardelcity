@@ -479,9 +479,26 @@ Este site mostra só dados da Câmara. Não dá nota e não dá opinião.</p>
 {AVISO}
 </header>
 
+<nav class="menu" aria-label="Seções do site">
+<a href="#inicio" data-pg="inicio" aria-current="page">Início</a>
+<a href="#bairro" data-pg="bairro">Seu bairro</a>
+<a href="#vereadores" data-pg="vereadores">Vereadores</a>
+<a href="#propostas" data-pg="propostas">Propostas</a>
+<a href="#votacoes" data-pg="votacoes">Votações</a>
+<a href="#sessoes" data-pg="sessoes">Sessões</a>
+<a href="#sobre" data-pg="sobre">Sobre os dados</a>
+</nav>
+
+<div class="pagina" id="pg-inicio" data-pagina="inicio">
 <section aria-labelledby="novidades"><p class="kick">Novidade</p><h2 id="novidades">Novidades da semana</h2>
 {NOVIDADES_HTML}</section>
 
+<section aria-labelledby="evolucao"><p class="kick">Ao longo do tempo</p><h2 id="evolucao">Evolução por mês</h2>
+<p class="small">As barras contam as propostas de vereadores mês a mês, desde {desde_txt}.</p>
+{EVOLUCAO_HTML}</section>
+</div>
+
+<div class="pagina" id="pg-bairro" data-pagina="bairro" hidden>
 <section aria-labelledby="buscaH"><p class="kick">Comece por aqui</p><h2 id="buscaH">O que pediram pelo seu bairro?</h2>
 <p class="small">Digite o bairro ou a rua. Sem nada digitado, você vê a cidade inteira. Funciona sem acento.</p>
 <div class="campo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -492,25 +509,16 @@ Este site mostra só dados da Câmara. Não dá nota e não dá opinião.</p>
 <script type="application/json" id="dados">{DADOS}</script></section>
 
 <section aria-labelledby="repetidos"><p class="kick">Só aqui</p><h2 id="repetidos">O problema que não some</h2>
-<p class="small">Quando o mesmo tipo de pedido volta várias vezes para a mesma rua, é sinal de que o assunto continua em pauta. O site da Câmara não mostra isso: nós cruzamos os pedidos um por um.</p>
-<div class="aviso2"><p><b>Pedido repetido não prova que a Prefeitura ignorou.</b></p>
-<p>O pedido anterior pode ter sido atendido e o problema voltou. A obra pode estar em andamento. A resposta pode estar em outro documento. Dois vereadores podem pedir coisas parecidas sem saber um do outro. Este site não sabe se houve resposta.</p></div>
+<p class="small">Quando o mesmo tipo de pedido volta várias vezes para a mesma rua, é sinal de que o assunto continua em pauta.</p>
+<div class="aviso2"><p><b>Pedido repetido não prova que a Prefeitura ignorou.</b> O pedido anterior pode ter sido atendido e o problema voltou, ou a obra está em andamento.</p></div>
 {rep_html}
 <details class="como"><summary>Como contamos</summary>
 <p>Contamos quando <b>o mesmo tipo de pedido</b> (como asfalto, iluminação ou limpeza) foi feito <b>mais de uma vez para o mesmo lugar</b>. Contam só indicações e requerimentos. Os lugares são achados pelo nome de rua, bairro ou prédio escrito em cada pedido. Nomes que aparecem só como referência ("entre a Rua A e a Rua B", "próximo à") não entram na conta, mas o programa pode errar, então confira o texto de cada pedido. Os tipos vêm de palavras do texto.</p></details>
 <details class="como"><summary>Mesmo lugar, assuntos diferentes</summary>
 <p class="small">Lugares que aparecem em mais de um pedido, com assuntos que não são do mesmo tipo. Não é repetição.</p>{mesmo_html}</details></section>
+</div>
 
-<section aria-labelledby="trabalho"><p class="kick">O trabalho da Câmara</p><h2 id="trabalho">Homenagem ou trabalho?</h2>
-<p class="small">São {n(TOTAL)} propostas até agora, e a conta sobe toda semana. Toque em um grupo para ler cada uma. Um grupo não vale mais que outro: é só contagem.</p>
-<div class="seg seg-g" aria-hidden="true">{barra}</div>
-<div class="gcs">{cartoes_grupo}</div>
-<div id="lista-grupo" class="painel" hidden></div></section>
-
-<section aria-labelledby="evolucao"><p class="kick">Ao longo do tempo</p><h2 id="evolucao">Evolução por mês</h2>
-<p class="small">A Câmara está produzindo mais ou menos? As barras contam as propostas de vereadores mês a mês, desde {desde_txt}.</p>
-{EVOLUCAO_HTML}</section>
-
+<div class="pagina" id="pg-vereadores" data-pagina="vereadores" hidden>
 <section aria-labelledby="vereadores"><p class="kick">Um por um</p><h2 id="vereadores">Os {len(VER)} vereadores</h2>
 <p class="small">Até agora, em {pct_iguais} de cada 100 votações todos votaram igual. Toque nos números do crachá para ver os detalhes.</p>
 <div class="ctrl"><div><label for="filtro" class="lbl">Buscar por nome</label><input id="filtro" type="search" autocomplete="off" placeholder="Nome do vereador"></div>
@@ -521,15 +529,29 @@ Este site mostra só dados da Câmara. Não dá nota e não dá opinião.</p>
 <option value="nao">Mais votos "Não"</option></select></div></div>
 <p class="small" id="mostrando" aria-live="polite"></p>
 <div id="lista">{cards}</div></section>
+</div>
 
+<div class="pagina" id="pg-propostas" data-pagina="propostas" hidden>
+<section aria-labelledby="trabalho"><p class="kick">O trabalho da Câmara</p><h2 id="trabalho">Homenagem ou trabalho?</h2>
+<p class="small">São {n(TOTAL)} propostas até agora. Toque em um grupo para ler cada uma. Um grupo não vale mais que outro: é só contagem.</p>
+<div class="seg seg-g" aria-hidden="true">{barra}</div>
+<div class="gcs">{cartoes_grupo}</div>
+<div id="lista-grupo" class="painel" hidden></div></section>
+</div>
+
+<div class="pagina" id="pg-votacoes" data-pagina="votacoes" hidden>
 <section aria-labelledby="divisao"><p class="kick">Votos</p><h2 id="divisao">Votações em que os vereadores votaram diferente</h2>
 <p class="small">As 20 mais recentes. As demais aparecem na ficha de cada vereador.</p>
 <ul class="splits">{div_html}</ul></section>
+</div>
 
+<div class="pagina" id="pg-sessoes" data-pagina="sessoes" hidden>
 <section aria-labelledby="sessoes"><p class="kick">Calendário</p><h2 id="sessoes">Sessões</h2>
 <ul class="sessions">{sessoes_li}</ul>
 <p class="small" style="margin-top:.75rem">Lista completa em {link(URL_SESSOES, "a pesquisa de sessões da Câmara")}.</p></section>
+</div>
 
+<div class="pagina" id="pg-sobre" data-pagina="sobre" hidden>
 <section aria-labelledby="fontes"><p class="kick">Transparência</p><h2 id="fontes">De onde vêm os números</h2>
 <p class="small">Tudo sai do sistema da própria Câmara Municipal ({link(SAPL + "/", "SAPL")}). Nada é digitado à mão: um programa baixa os dados todos os dias de madrugada.</p>
 <div class="fc">
@@ -554,6 +576,7 @@ Este site mostra só dados da Câmara. Não dá nota e não dá opinião.</p>
 
 <section aria-labelledby="palavras"><h2 id="palavras">Palavras que aparecem</h2>
 <p class="small">Explicações gerais, escritas por este site. Não vêm da Câmara.</p><dl>{gloss}</dl></section>
+</div>
 
 <footer><p>Radar {e(CIDADE)} é um projeto independente, feito por morador, sem vínculo com a Câmara, com a Prefeitura ou com partido.</p>
 <p>Fonte: Câmara Municipal de {e(CIDADE)}, sistema {link(SAPL + "/", "SAPL")}. Coleta de {conferido}.</p>
