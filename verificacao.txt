@@ -1,0 +1,28 @@
+# Verificação dos dados
+
+✔ parlamentares: 21 registros
+✔ sessoes: 83 registros
+✔ materias: 2043 registros
+✔ presencas: 1011 registros
+✔ votacoes: 1302 registros
+✔ vereadores ativos: 13
+✔ ids de vereadores sem repetição
+✔ sessões: 83, sem repetição
+✔ datas das sessões dentro do período
+✔ presença registrada em 100% das sessões
+✔ toda presença aponta para sessão e vereador conhecidos
+✔ nenhuma sessão com mais presentes que o possível
+✔ votações nominais: 1302, cada uma com número de votos possível
+✔ todo voto é de vereador conhecido
+✔ toda votação aponta para uma sessão conhecida
+✔ matérias: 2043, das quais 1199 com vereador como autor
+✔ matérias sem texto: 0
+✔ ids de matérias sem repetição
+✔ nenhuma matéria com data no futuro
+✔ parlamentares: 21 antes, 21 agora, 0 sumiram
+✔ sessoes: 83 antes, 83 agora, 0 sumiram
+✔ materias: 2043 antes, 2043 agora, 0 sumiram
+✔ presencas: 1004 antes, 1011 agora, 1 sumiram (primeiros ids: (226, 18))
+⚠ votacoes: 1309 antes, 1302 agora, 64 sumiram (primeiros ids: 1793, 1800, 1830, 1836, 1891, 1898, 1911, 1918, 1919, 1921, 1923, 1937, 1948, 1958, 1975, 1988, 1990, 1995, 2007, 2027...): sumiu mais do que o permitido (só a comparação com a versão anterior falhou: publica com aviso)
+
+RESULTADO: pode publicar COM AVISO: a comparação com a versão anterior falhou.
