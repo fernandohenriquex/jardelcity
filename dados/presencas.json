@@ -493,6 +493,10 @@
  },
  {
   "sessao": 188,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 188,
   "parlamentar": 19
  },
  {
@@ -1149,6 +1153,10 @@
  },
  {
   "sessao": 201,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 201,
   "parlamentar": 19
  },
  {
@@ -1297,6 +1305,10 @@
  },
  {
   "sessao": 204,
+  "parlamentar": 17
+ },
+ {
+  "sessao": 204,
   "parlamentar": 18
  },
  {
@@ -1349,6 +1361,10 @@
  },
  {
   "sessao": 205,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 205,
   "parlamentar": 19
  },
  {
@@ -1861,6 +1877,10 @@
  },
  {
   "sessao": 215,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 215,
   "parlamentar": 19
  },
  {
@@ -2417,10 +2437,6 @@
  },
  {
   "sessao": 226,
-  "parlamentar": 18
- },
- {
-  "sessao": 226,
   "parlamentar": 19
  },
  {
@@ -2926,6 +2942,10 @@
  {
   "sessao": 237,
   "parlamentar": 17
+ },
+ {
+  "sessao": 237,
+  "parlamentar": 18
  },
  {
   "sessao": 237,
@@ -3186,6 +3206,10 @@
  {
   "sessao": 243,
   "parlamentar": 9
+ },
+ {
+  "sessao": 243,
+  "parlamentar": 10
  },
  {
   "sessao": 243,
@@ -3994,6 +4018,10 @@
  {
   "sessao": 261,
   "parlamentar": 16
+ },
+ {
+  "sessao": 261,
+  "parlamentar": 17
  },
  {
   "sessao": 261,
