@@ -180,8 +180,12 @@ def coletar():
     # 2) sessões (campos vistos numa resposta real)
     print("Sessões...")
     sess_brutas = baixar("sessao")
+    amanha = (datetime.date.today() + datetime.timedelta(days=1)).isoformat()
     sessoes = [dict(id=r["id"], data=r["data_inicio"], titulo=r["__str__"], tipo=r.get("tipo"), url_ata=https(r.get("upload_ata")))
-               for r in sess_brutas if r["data_inicio"] >= DESDE]
+               for r in sess_brutas if DESDE <= r["data_inicio"] <= amanha]
+    futuras = sum(1 for r in sess_brutas if r["data_inicio"] > amanha)
+    if futuras:
+        relatorio.append(f"sessões com data no futuro ignoradas por enquanto: {futuras} (entram quando a data chegar)")
     ids_sessao = {s["id"] for s in sessoes}
     salvar("sessoes.json", sessoes)
     relatorio.append(f"sessões desde {DESDE}: {len(sessoes)} (de {len(sess_brutas)} no total)")
