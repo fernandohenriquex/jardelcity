@@ -8185,6 +8185,17 @@
   ]
  },
  {
+  "id": 5371,
+  "tipo": "Requerimento verbal - Plenário",
+  "numero": 37,
+  "ano": 2026,
+  "ementa": "Dispensa de leitura, discussão e votação em bloco dos requerimentos de urgências nºs 67 e 68, ambos de 2026 , referentes aos PLs 67 e 68/2026-Exe.",
+  "data": "2026-12-14",
+  "autores": [
+   7
+  ]
+ },
+ {
   "id": 4530,
   "tipo": "Ordem do dia - dispensa de leitura/votação em bloc",
   "numero": 1,
@@ -8570,6 +8581,17 @@
   ]
  },
  {
+  "id": 5372,
+  "tipo": "Dispensa de Parecer - Comissão Permanente/Temp",
+  "numero": 18,
+  "ano": 2026,
+  "ementa": "Dispensa de pareceres de todas as comissões permanentes (JR - FOCP - SASMA - ECE) , referentes aos PLs 67/2026-Exe e 68/2026-Exe.",
+  "data": "2026-12-14",
+  "autores": [
+   7
+  ]
+ },
+ {
   "id": 4829,
   "tipo": "Dilação de Prazo",
   "numero": 1,
@@ -8612,6 +8634,15 @@
   "ano": 2026,
   "ementa": "Ofício n.º 200/2026 - MENSAGEM N.º 059/2026 - VETO PARCIAL ao Autógrafo de Lei n.º 4686/2026 (Projeto de Lei n.º 06/2026 do Legislativo, de autoria do Vereador Rogerio Bello Lima Conga, “INSTITUI O PROGRAMA MUNICIPAL DE PREVENÇÃO, CONSCIENTIZAÇÃO E COMBATE À OBESIDADE NO MUNICÍPIO DE JARDINÓPOLIS/SP, ABRANGENDO ADULTOS E CRIANÇAS, E DÁ OUTRAS PROVIDÊNCIAS”).",
   "data": "2026-09-24",
+  "autores": []
+ },
+ {
+  "id": 5373,
+  "tipo": "Veto Parcial",
+  "numero": 2,
+  "ano": 2026,
+  "ementa": "Ofício n.º 259/2026 - MENSAGEM N.º 070/2026 - VETO PARCIAL ao Autógrafo de Lei n.º 4708/2026 (Projeto de Lei n.º 20/2026 do Legislativo, de autoria da Mesa Diretora da Câmara, “Dispõe sobre a regulamentação do artigo 140-A da Lei Orgânica do Município de Jardinópolis, estabelecendo normas, critérios, procedimentos de análise técnica, impedimentos, execução, transparência e controle das Emendas Parlamentares Individuais Impositivas e dá outras providências.”)",
+  "data": "2026-12-11",
   "autores": []
  },
  {

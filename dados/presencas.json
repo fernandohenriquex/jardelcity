@@ -2437,6 +2437,10 @@
  },
  {
   "sessao": 226,
+  "parlamentar": 18
+ },
+ {
+  "sessao": 226,
   "parlamentar": 19
  },
  {
@@ -4049,10 +4053,6 @@
  },
  {
   "sessao": 262,
-  "parlamentar": 4
- },
- {
-  "sessao": 262,
   "parlamentar": 9
  },
  {
@@ -4062,14 +4062,6 @@
  {
   "sessao": 262,
   "parlamentar": 17
- },
- {
-  "sessao": 262,
-  "parlamentar": 18
- },
- {
-  "sessao": 262,
-  "parlamentar": 19
  },
  {
   "sessao": 262,
