@@ -1,3 +1,0 @@
-Nesta atualização, a comparação com a versão anterior falhou:
-- votacoes: 1302 antes, 1317 agora, 34 sumiram (primeiros ids: 1799, 1867, 1890, 1899, 1936, 1974, 1976, 1978, 1994, 2006, 2046, 2059, 2140, 2141, 2156, 2195, 2244, 2298, 2304, 2313...): sumiu mais do que o permitido
-Os números abaixo podem estar incompletos. Os dados em si passaram em todos os testes de coerência.
