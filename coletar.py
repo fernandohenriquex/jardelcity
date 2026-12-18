@@ -123,16 +123,27 @@ def explorar():
         except Exception as ex:  # noqa: BLE001
             linhas.append(f"{caminho}: {ex}")
     linhas.append("")
+    erros_seguidos = 0
     for chave, caminho in EP.items():
         try:
-            d = get(f"{BASE}{caminho}?page_size=2")
+            # Explorar é só conferência: 1 tentativa por endereço, sem repetir.
+            # Com 4 tentativas e timeout de 60s, um SAPL fora do ar fazia esta
+            # etapa levar ~57 min (execução de 18/12/2026) antes da coleta.
+            d = get(f"{BASE}{caminho}?page_size=2", tentativas=1)
             regs = d["results"] if isinstance(d, dict) and "results" in d else d
             total = d.get("pagination", {}).get("total_entries", "?") if isinstance(d, dict) else len(regs)
             linhas.append(f"== {chave}  {caminho}  (total: {total})")
             if regs:
                 linhas.append(json.dumps(sem_dados_pessoais(regs[0]), ensure_ascii=False)[:1500])
+            erros_seguidos = 0
         except Exception as ex:  # noqa: BLE001
             linhas.append(f"== {chave}  {caminho}  ERRO: {ex}")
+            erros_seguidos += 1
+            if erros_seguidos >= 3:
+                linhas.append("")
+                linhas.append("3 endereços seguidos sem resposta: SAPL provavelmente fora do ar, "
+                              "exploração interrompida para a coleta tentar logo em seguida.")
+                break
         linhas.append("")
         time.sleep(PAUSA)
     texto = "\n".join(linhas)
