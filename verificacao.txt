@@ -1,0 +1,28 @@
+# Verificação dos dados
+
+✔ parlamentares: 21 registros
+✔ sessoes: 84 registros
+✔ materias: 2046 registros
+✔ presencas: 1019 registros
+✔ votacoes: 1317 registros
+✔ vereadores ativos: 13
+✔ ids de vereadores sem repetição
+✔ sessões: 84, sem repetição
+✔ datas das sessões dentro do período
+✔ presença registrada em 100% das sessões
+✔ toda presença aponta para sessão e vereador conhecidos
+✔ nenhuma sessão com mais presentes que o possível
+✔ votações nominais: 1317, cada uma com número de votos possível
+✔ todo voto é de vereador conhecido
+✔ toda votação aponta para uma sessão conhecida
+✔ matérias: 2046, das quais 1201 com vereador como autor
+✔ matérias sem texto: 0
+✔ ids de matérias sem repetição
+✔ nenhuma matéria com data no futuro
+✔ parlamentares: 21 antes, 21 agora, 0 sumiram
+✔ sessoes: 84 antes, 84 agora, 0 sumiram
+✔ materias: 2046 antes, 2046 agora, 0 sumiram
+✔ presencas: 1019 antes, 1019 agora, 0 sumiram
+✔ votacoes: 1317 antes, 1317 agora, 0 sumiram
+
+RESULTADO: pode publicar.
